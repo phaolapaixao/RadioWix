@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS from node_modules -->
+    <link href="node_modules/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="node_modules/bootstrap-icons/font/bootstrap-icons.css">
+
+
+    <title>RadioWix - Podcasts</title>
+    <meta name="description" content="Ouça os m                    });
+                });
+            }
+            
+            // Controle de áudio já é feito pelo audio-controller.js
+        });
+    </script>es podcasts da RadioWix. Episódios sobre tecnologia, ciência, música e muito mais.">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html" role="banner">
+                <i class="bi bi-broadcast-pin me-2"></i>RadioWix
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <i class="bi bi-house me-1"></i>Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="programacao.html">
+                            <i class="bi bi-calendar3 me-1"></i>Programação
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="podcasts.html">
+                            <i class="bi bi-headphones me-1"></i>Podcasts
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html">
+                            <i class="bi bi-newspaper me-1"></i>Notícias
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contato.html">
+                            <i class="bi bi-envelope me-1"></i>Contato
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="locutores.html">
+                            <i class="bi bi-people me-1"></i>Locutores
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="sobre.html">
+                            <i class="bi bi-people me-1"></i>Sobre
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container text-center">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <i class="bi bi-headphones display-1 mb-3"></i>
+                    <h1 class="display-4 fw-bold mb-3">Nossos Podcasts</h1>
+                    <p class="lead mb-4">
+                        Explore nossa coleção de episódios exclusivos sobre tecnologia, ciência, música e muito mais. 
+                        Conteúdo de qualidade para mentes curiosas.
+                    </p>
+                    <div class="d-flex flex-wrap justify-content-center gap-3">
+                        <span class="badge bg-light text-primary fs-6 px-3 py-2">
+                            <i class="bi bi-star-fill me-1"></i>Episódios Semanais
+                        </span>
+                        <span class="badge bg-light text-primary fs-6 px-3 py-2">
+                            <i class="bi bi-download me-1"></i>Download Gratuito
+                        </span>
+                        <span class="badge bg-light text-primary fs-6 px-3 py-2">
+                            <i class="bi bi-rss me-1"></i>Feed RSS
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container my-5">
+        <!-- Section Header -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <div class="text-center mb-4">
+                    <h2 class="display-5 fw-bold text-primary mb-3">
+                        <i class="bi bi-collection-play me-2"></i>Últimos Episódios
+                    </h2>
+                    <p class="lead text-muted">
+                        Descubra nossos episódios mais recentes e mergulhe em conversas fascinantes
+                    </p>
+                    <hr class="w-25 mx-auto border-primary border-3 opacity-75">
+                </div>
+            </div>
+        </div>
+
+        <!-- Filter and Search Section -->
+        <div class="row mb-4">
+            <div class="col-12">
+                <div class="bg-light p-4 rounded-3 shadow-sm">
+                    <div class="row align-items-center">
+                        <div class="col-md-6 mb-3 mb-md-0">
+                            <div class="input-group">
+                                <span class="input-group-text bg-primary text-white">
+                                    <i class="bi bi-search"></i>
+                                </span>
+                                <input type="text" class="form-control" placeholder="Buscar episódios...">
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex flex-wrap gap-2 justify-content-md-end">
+                                <button class="btn btn-outline-primary btn-sm active">
+                                    <i class="bi bi-collection me-1"></i>Todos
+                                </button>
+                                <button class="btn btn-outline-primary btn-sm">
+                                    <i class="bi bi-cpu me-1"></i>Tecnologia
+                                </button>
+                                <button class="btn btn-outline-primary btn-sm">
+                                    <i class="bi bi-music-note me-1"></i>Música
+                                </button>
+                                <button class="btn btn-outline-primary btn-sm">
+                                    <i class="bi bi-rocket me-1"></i>Ciência
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Episodes Grid -->
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            
+            <!-- Episode 1 -->
+            <div class="col">
+                <div class="card shadow-sm h-100 card-hover border-0">
+                    <div class="position-relative">
+                        <img src="imagens/o-inicio-de-tudo.png" class="card-img-top card-img-custom" alt="Capa do Episódio 01">
+                        <div class="position-absolute top-0 end-0 m-2">
+                            <span class="badge bg-success">
+                                <i class="bi bi-circle-fill me-1" style="font-size: 0.5rem;"></i>Novo
+                            </span>
+                        </div>
+                        <div class="position-absolute bottom-0 start-0 m-2">
+                            <span class="badge bg-dark bg-opacity-75">
+                                <i class="bi bi-clock me-1"></i>45 min
+                            </span>
+                        </div>
+                    </div>
+                    
+                    <div class="card-body d-flex flex-column">
+                        <div class="mb-3">
+                            <span class="badge bg-primary bg-opacity-10 text-primary mb-2">
+                                <i class="bi bi-cpu me-1"></i>Tecnologia
+                            </span>
+                        </div>
+                        
+                        <h5 class="card-title text-primary fw-bold">E01: O Início de Tudo</h5>
+                        <h6 class="card-subtitle mb-3 text-muted">
+                            <i class="bi bi-calendar3 me-2"></i>Lançado em 27/09/2025
+                        </h6>
+                        <p class="card-text flex-grow-1">Neste episódio inaugural, exploramos a história secreta da inteligência artificial e como ela afetará nosso futuro próximo.</p>
+                        
+                        <div class="mt-auto">
+                            <audio controls class="audio-player-full mb-3">
+                                <source src="audios/podcast-ep01-inicio.mp3" type="audio/mpeg">
+                                Seu navegador não suporta o elemento de áudio.
+                            </audio>
+                            
+                            <div class="d-flex gap-2">
+                                <a href="#" class="btn btn-primary btn-sm flex-grow-1">
+                                    <i class="bi bi-file-text me-1"></i>Show Notes
+                                </a>
+                                <button class="btn btn-outline-primary btn-sm" title="Curtir">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                                <button class="btn btn-outline-primary btn-sm" title="Compartilhar">
+                                    <i class="bi bi-share"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Episode 2 -->
+            <div class="col">
+                <div class="card shadow-sm h-100 card-hover border-0">
+                    <div class="position-relative">
+                        <img src="imagens/viagem-a-marte.png" class="card-img-top card-img-custom" alt="Capa do Episódio 02">
+                        <div class="position-absolute bottom-0 start-0 m-2">
+                            <span class="badge bg-dark bg-opacity-75">
+                                <i class="bi bi-clock me-1"></i>52 min
+                            </span>
+                        </div>
+                    </div>
+                    
+                    <div class="card-body d-flex flex-column">
+                        <div class="mb-3">
+                            <span class="badge bg-danger bg-opacity-10 text-danger mb-2">
+                                <i class="bi bi-rocket me-1"></i>Ciência
+                            </span>
+                        </div>
+                        
+                        <h5 class="card-title text-primary fw-bold">E02: Viagem a Marte</h5>
+                        <h6 class="card-subtitle mb-3 text-muted">
+                            <i class="bi bi-calendar3 me-2"></i>Lançado em 20/09/2025
+                        </h6>
+                        <p class="card-text flex-grow-1">Discutimos os desafios e as promessas da primeira missão tripulada a Marte, com entrevistas exclusivas a cientistas.</p>
+                        
+                        <div class="mt-auto">
+                            <audio controls class="audio-player-full mb-3">
+                                <source src="audios/podcast-ep02-marte.mp3" type="audio/mpeg">
+                                Seu navegador não suporta o elemento de áudio.
+                            </audio>
+                            
+                            <div class="d-flex gap-2">
+                                <a href="#" class="btn btn-primary btn-sm flex-grow-1">
+                                    <i class="bi bi-file-text me-1"></i>Show Notes
+                                </a>
+                                <button class="btn btn-outline-primary btn-sm" title="Curtir">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                                <button class="btn btn-outline-primary btn-sm" title="Compartilhar">
+                                    <i class="bi bi-share"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Episode 3 -->
+            <div class="col">
+                <div class="card shadow-sm h-100 card-hover border-0">
+                    <div class="position-relative">
+                        <img src="imagens/musica-e-neuro.png" class="card-img-top card-img-custom" alt="Capa do Episódio 03">
+                        <div class="position-absolute bottom-0 start-0 m-2">
+                            <span class="badge bg-dark bg-opacity-75">
+                                <i class="bi bi-clock me-1"></i>38 min
+                            </span>
+                        </div>
+                    </div>
+                    
+                    <div class="card-body d-flex flex-column">
+                        <div class="mb-3">
+                            <span class="badge bg-success bg-opacity-10 text-success mb-2">
+                                <i class="bi bi-music-note me-1"></i>Música
+                            </span>
+                        </div>
+                        
+                        <h5 class="card-title text-primary fw-bold">E03: Música e Neurociência</h5>
+                        <h6 class="card-subtitle mb-3 text-muted">
+                            <i class="bi bi-calendar3 me-2"></i>Lançado em 13/09/2025
+                        </h6>
+                        <p class="card-text flex-grow-1">Como a música afeta o cérebro? Uma análise profunda sobre ritmo, melodia e nossas emoções.</p>
+                        
+                        <div class="mt-auto">
+                            <audio controls class="audio-player-full mb-3">
+                                <source src="audios/podcast-ep03-musica.mp3" type="audio/mpeg">
+                                Seu navegador não suporta o elemento de áudio.
+                            </audio>
+                            
+                            <div class="d-flex gap-2">
+                                <a href="#" class="btn btn-primary btn-sm flex-grow-1">
+                                    <i class="bi bi-file-text me-1"></i>Show Notes
+                                </a>
+                                <button class="btn btn-outline-primary btn-sm" title="Curtir">
+                                    <i class="bi bi-heart"></i>
+                                </button>
+                                <button class="btn btn-outline-primary btn-sm" title="Compartilhar">
+                                    <i class="bi bi-share"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Load More Section -->
+        <div class="row mt-5">
+            <div class="col-12 text-center">
+                <button class="btn btn-outline-primary btn-lg px-5">
+                    <i class="bi bi-arrow-down-circle me-2"></i>Carregar Mais Episódios
+                </button>
+            </div>
+        </div>
+
+        <!-- Newsletter Section -->
+        <div class="row mt-5">
+            <div class="col-12">
+                <div class="bg-primary bg-opacity-10 p-5 rounded-3 text-center border border-primary border-opacity-25">
+                    <div class="row justify-content-center">
+                        <div class="col-lg-8">
+                            <i class="bi bi-envelope-heart display-4 text-primary mb-3"></i>
+                            <h3 class="fw-bold text-primary mb-3">Não Perca Nenhum Episódio!</h3>
+                            <p class="text-muted mb-4">
+                                Inscreva-se em nossa newsletter e receba notificações sempre que um novo episódio for lançado.
+                            </p>
+                            <div class="input-group input-group-lg">
+                                <input type="email" class="form-control" placeholder="Seu melhor e-mail">
+                                <button class="btn btn-primary px-4" type="button">
+                                    <i class="bi bi-send me-2"></i>Inscrever-se
+                                </button>
+                            </div>
+                            <small class="text-muted d-block mt-2">
+                                <i class="bi bi-shield-check me-1"></i>Seus dados estão seguros conosco
+                            </small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>    </main>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white pt-5 pb-3 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="fw-bold mb-3">
+                        <i class="bi bi-broadcast-pin me-2"></i>RadioWix
+                    </h5>
+                    <p class="text-white-50 mb-3">
+                        Sua estação de rádio digital favorita. Música, podcasts e entretenimento de qualidade para todos os momentos.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-white-50 fs-4" aria-label="Facebook" title="Facebook">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                        <a href="#" class="text-white-50 fs-4" aria-label="Instagram" title="Instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                        <a href="#" class="text-white-50 fs-4" aria-label="Twitter" title="Twitter">
+                            <i class="bi bi-twitter"></i>
+                        </a>
+                        <a href="#" class="text-white-50 fs-4" aria-label="YouTube" title="YouTube">
+                            <i class="bi bi-youtube"></i>
+                        </a>
+                        <a href="#" class="text-white-50 fs-4" aria-label="Spotify" title="Spotify">
+                            <i class="bi bi-spotify"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="fw-bold mb-3">Navegação</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <a href="index.html" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-house me-1"></i>Home
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="programacao.html" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-calendar3 me-1"></i>Programação
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="podcasts.html" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-headphones me-1"></i>Podcasts
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="locutores.html" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-people me-1"></i>Locutores
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h6 class="fw-bold mb-3">Ouça em</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <a href="#" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-spotify me-2"></i>Spotify
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-apple me-2"></i>Apple Podcasts
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-google me-2"></i>Google Podcasts
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-rss me-2"></i>Feed RSS
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 mb-4">
+                    <h6 class="fw-bold mb-3">Contato</h6>
+                    <ul class="list-unstyled text-white-50">
+                        <li class="mb-2">
+                            <i class="bi bi-envelope me-2"></i>contato@radiowix.com
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-telephone me-2"></i>(11) 99999-9999
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-geo-alt me-2"></i>São Paulo, SP
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-clock me-2"></i>24h no ar
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <hr class="border-white-50 my-4">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-white-50 mb-0">
+                        &copy; 2025 RadioWix. Todos os direitos reservados.
+                    </p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <small class="text-white-50">
+                        <a href="politica-privacidade.html" class="text-white-50 text-decoration-none me-3">Política de Privacidade</a>
+                        <a href="#" class="text-white-50 text-decoration-none">Termos de Uso</a>
+                    </small>
+                </div>
+            </div>
+            <div class="row mt-2">
+                <div class="col-12 text-center">
+                    <small class="text-white-50" style="opacity: 0.7; font-size: 0.75rem;">
+                        <i class="bi bi-mortarboard me-1"></i>Projeto desenvolvido para fins acadêmicos
+                    </small>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Bootstrap JS from node_modules -->
+        <!-- Bootstrap JS -->
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Controlador Global de Áudio -->
+    <script src="js/audio-controller.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script>
+
+        
+        // Search functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const searchInput = document.querySelector('input[placeholder="Buscar episódios..."]');
+            const filterButtons = document.querySelectorAll('.btn-outline-primary');
+            
+            // Search episodes
+            if (searchInput) {
+                searchInput.addEventListener('input', function() {
+                    const searchTerm = this.value.toLowerCase();
+                    const episodeCards = document.querySelectorAll('.card-hover');
+                    
+                    episodeCards.forEach(card => {
+                        const title = card.querySelector('.card-title').textContent.toLowerCase();
+                        const description = card.querySelector('.card-text').textContent.toLowerCase();
+                        
+                        if (title.includes(searchTerm) || description.includes(searchTerm)) {
+                            card.closest('.col').style.display = 'block';
+                        } else {
+                            card.closest('.col').style.display = 'none';
+                        }
+                    });
+                });
+            }
+            
+            // Filter by category
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    
+                    const category = this.textContent.trim();
+                    const episodeCards = document.querySelectorAll('.card-hover');
+                    
+                    episodeCards.forEach(card => {
+                        if (category === 'Todos') {
+                            card.closest('.col').style.display = 'block';
+                        } else {
+                            const cardCategory = card.querySelector('.badge').textContent.trim();
+                            if (cardCategory.includes(category)) {
+                                card.closest('.col').style.display = 'block';
+                            } else {
+                                card.closest('.col').style.display = 'none';
+                            }
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

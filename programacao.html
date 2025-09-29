@@ -1,0 +1,1205 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programação | RadioWix</title>
+    
+    <!-- Bootstrap CSS from node_modules -->
+    <link href="node_modules/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    
+    <!-- Custom CSS -->
+    <link href="estilos.css" rel="stylesheet">
+</head>
+<body>
+<!-- Navigation -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top shadow">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">
+            <img src="imagens/logo.png" alt="RadioWix" width="40" height="40" class="me-2">
+            RadioWix
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">
+                        <i class="bi bi-house me-1"></i>Home
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="programacao.html">
+                        <i class="bi bi-calendar3 me-1"></i>Programação
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="podcasts.html">
+                        <i class="bi bi-headphones me-1"></i>Podcasts
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="noticias.html">
+                        <i class="bi bi-newspaper me-1"></i>Notícias
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contato.html">
+                        <i class="bi bi-envelope me-1"></i>Contato
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="locutores.html">
+                        <i class="bi bi-people me-1"></i>Locutores
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="sobre.html">
+                        <i class="bi bi-people me-1"></i>Sobre
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="hero-section mb-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="hero-content">
+                        <i class="bi bi-calendar3 hero-icon mb-3"></i>
+                        <h1 class="hero-title mb-3">Nossa Programação</h1>
+                        <p class="hero-subtitle mb-4">Descubra os melhores programas da RadioWix ao longo da semana. De música a debates, temos conteúdo para todos os gostos!</p>
+                        <div class="hero-stats row">
+                            <div class="col-md-4">
+                                <div class="stat-card">
+                                    <i class="bi bi-broadcast-pin"></i>
+                                    <h3>24h</h3>
+                                    <p>No Ar</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="stat-card">
+                                    <i class="bi bi-people"></i>
+                                    <h3>10+</h3>
+                                    <p>Programas</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="stat-card">
+                                    <i class="bi bi-mic"></i>
+                                    <h3>5+</h3>
+                                    <p>Locutores</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+
+        <!-- Navegação dos Dias -->
+        <div class="schedule-tabs-wrapper mb-5">
+            <ul class="nav nav-pills schedule-tabs justify-content-center" id="pills-tab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="pills-segunda-tab" data-bs-toggle="pill" data-bs-target="#pills-segunda" type="button" role="tab" aria-controls="pills-segunda" aria-selected="true">
+                        <i class="bi bi-calendar-day me-2"></i>Segunda
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="pills-terca-tab" data-bs-toggle="pill" data-bs-target="#pills-terca" type="button" role="tab" aria-controls="pills-terca" aria-selected="false">
+                        <i class="bi bi-calendar-day me-2"></i>Terça
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="pills-quarta-tab" data-bs-toggle="pill" data-bs-target="#pills-quarta" type="button" role="tab" aria-controls="pills-quarta" aria-selected="false">
+                        <i class="bi bi-calendar-day me-2"></i>Quarta
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="pills-quinta-tab" data-bs-toggle="pill" data-bs-target="#pills-quinta" type="button" role="tab" aria-controls="pills-quinta" aria-selected="false">
+                        <i class="bi bi-calendar-day me-2"></i>Quinta
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="pills-sexta-tab" data-bs-toggle="pill" data-bs-target="#pills-sexta" type="button" role="tab" aria-controls="pills-sexta" aria-selected="false">
+                        <i class="bi bi-calendar-day me-2"></i>Sexta
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="pills-sabado-tab" data-bs-toggle="pill" data-bs-target="#pills-sabado" type="button" role="tab" aria-controls="pills-sabado" aria-selected="false">
+                        <i class="bi bi-calendar-day me-2"></i>Sábado
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="pills-domingo-tab" data-bs-toggle="pill" data-bs-target="#pills-domingo" type="button" role="tab" aria-controls="pills-domingo" aria-selected="false">
+                        <i class="bi bi-calendar-day me-2"></i>Domingo
+                    </button>
+                </li>
+            </ul>
+        </div>
+
+        <div class="tab-content" id="pills-tabContent">
+
+            <div class="tab-pane fade show active" id="pills-segunda" role="tabpanel" aria-labelledby="pills-segunda-tab" tabindex="0">
+                <div class="day-header mb-4">
+                    <h3 class="day-title">
+                        <i class="bi bi-calendar3 me-2"></i>Segunda-feira
+                        <span class="day-date">Hoje</span>
+                    </h3>
+                </div>
+                
+                <div class="programs-grid">
+                    <div class="program-card morning">
+                        <div class="program-time">
+                            <i class="bi bi-clock"></i>
+                            <span>08:00 - 10:00</span>
+                        </div>
+                        <div class="program-content">
+                            <div class="program-header">
+                                <h4 class="program-title">Despertar Positivo</h4>
+                                <div class="program-status live">
+                                    <i class="bi bi-broadcast"></i>
+                                    <span>NO AR</span>
+                                </div>
+                            </div>
+                            <div class="program-presenter">
+                                <img src="imagens/programacao1.png" alt="programacao 1" class="presenter-avatar">
+                                <div class="presenter-info">
+                                    <span class="presenter-name">Maria Silva</span>
+                                    <span class="presenter-role">Apresentadora</span>
+                                </div>
+                            </div>
+                            <p class="program-description">O melhor do Pop e Rock dos anos 80 e 90 para começar a semana com energia total! Notícias leves e curiosidades.</p>
+                            <div class="program-tags">
+                                <span class="program-tag music">
+                                    <i class="bi bi-music-note"></i>Música
+                                </span>
+                                <span class="program-tag news">
+                                    <i class="bi bi-newspaper"></i>Notícias
+                                </span>
+                            </div>
+                            <div class="program-actions">
+                                <button class="btn btn-primary btn-sm">
+                                    <i class="bi bi-play-fill me-1"></i>Ouvir Agora
+                                </button>
+                                <button class="btn btn-outline-secondary btn-sm">
+                                    <i class="bi bi-heart me-1"></i>Favoritar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="program-card afternoon">
+                        <div class="program-time">
+                            <i class="bi bi-clock"></i>
+                            <span>10:00 - 12:00</span>
+                        </div>
+                        <div class="program-content">
+                            <div class="program-header">
+                                <h4 class="program-title">Bate Papo Tech</h4>
+                                <div class="program-status upcoming">
+                                    <i class="bi bi-clock-history"></i>
+                                    <span>EM BREVE</span>
+                                </div>
+                            </div>
+                            <div class="program-presenter">
+                                <img src="imagens/programaca2.png" alt="programacao 2" class="presenter-avatar">
+                                <div class="presenter-info">
+                                    <span class="presenter-name">João Oliveira</span>
+                                    <span class="presenter-role">Especialista em Tech</span>
+                                </div>
+                            </div>
+                            <p class="program-description">Novidades do mundo da tecnologia, entrevistas com especialistas e dicas de aplicativos e gadgets. Participe ao vivo!</p>
+                            <div class="program-tags">
+                                <span class="program-tag tech">
+                                    <i class="bi bi-cpu"></i>Tecnologia
+                                </span>
+                                <span class="program-tag interactive">
+                                    <i class="bi bi-chat-dots"></i>Interativo
+                                </span>
+                            </div>
+                            <div class="program-actions">
+                                <button class="btn btn-outline-primary btn-sm">
+                                    <i class="bi bi-bell me-1"></i>Lembrar-me
+                                </button>
+                                <button class="btn btn-outline-secondary btn-sm">
+                                    <i class="bi bi-share me-1"></i>Compartilhar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="program-card evening">
+                        <div class="program-time">
+                            <i class="bi bi-clock"></i>
+                            <span>18:00 - 20:00</span>
+                        </div>
+                        <div class="program-content">
+                            <div class="program-header">
+                                <h4 class="program-title">Hora do Rush</h4>
+                                <div class="program-status scheduled">
+                                    <i class="bi bi-calendar-check"></i>
+                                    <span>AGENDADO</span>
+                                </div>
+                            </div>
+                            <div class="program-presenter">
+                                <img src="imagens/programacao3.png" alt="programacao3" class="presenter-avatar">
+                                <div class="presenter-info">
+                                    <span class="presenter-name">Ana Santos</span>
+                                    <span class="presenter-role">Locutora</span>
+                                </div>
+                            </div>
+                            <p class="program-description">As melhores músicas para acompanhar você no trânsito de volta para casa. Hits atuais e clássicos atemporais.</p>
+                            <div class="program-tags">
+                                <span class="program-tag music">
+                                    <i class="bi bi-music-note"></i>Música
+                                </span>
+                                <span class="program-tag hits">
+                                    <i class="bi bi-star"></i>Hits
+                                </span>
+                            </div>
+                            <div class="program-actions">
+                                <button class="btn btn-outline-primary btn-sm">
+                                    <i class="bi bi-bell me-1"></i>Lembrar-me
+                                </button>
+                                <button class="btn btn-outline-secondary btn-sm">
+                                    <i class="bi bi-heart me-1"></i>Favoritar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane fade" id="pills-terca" role="tabpanel" aria-labelledby="pills-terca-tab" tabindex="0">
+                <div class="day-header mb-4">
+                    <h3 class="day-title">
+                        <i class="bi bi-calendar3 me-2"></i>Terça-feira
+                    </h3>
+                </div>
+                
+                <div class="programs-grid">
+                    <div class="program-card morning">
+                        <div class="program-time">
+                            <i class="bi bi-clock"></i>
+                            <span>06:30 - 08:30</span>
+                        </div>
+                        <div class="program-content">
+                            <div class="program-header">
+                                <h4 class="program-title">Terça Informativa</h4>
+                                <div class="program-status scheduled">
+                                    <i class="bi bi-calendar-check"></i>
+                                    <span>AGENDADO</span>
+                                </div>
+                            </div>
+                            <div class="program-presenter">
+                                <img src="imagens/programacao4.png" alt="programação 4" class="presenter-avatar">
+                                <div class="presenter-info">
+                                    <span class="presenter-name">Roberto Silva</span>
+                                    <span class="presenter-role">Jornalista e Locutor</span>
+                                </div>
+                            </div>
+                            <p class="program-description">Comece a terça bem informado! Notícias locais e nacionais, previsão do tempo, trânsito e as principais informações para seu dia.</p>
+                            <div class="program-tags">
+                                <span class="program-tag news">
+                                    <i class="bi bi-newspaper"></i>Notícias
+                                </span>
+                                <span class="program-tag info">
+                                    <i class="bi bi-info-circle"></i>Informativo
+                                </span>
+                            </div>
+                            <div class="program-actions">
+                                <button class="btn btn-outline-primary btn-sm">
+                                    <i class="bi bi-bell me-1"></i>Lembrar-me
+                                </button>
+                                <button class="btn btn-outline-secondary btn-sm">
+                                    <i class="bi bi-share me-1"></i>Compartilhar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="program-card afternoon">
+                        <div class="program-time">
+                            <i class="bi bi-clock"></i>
+                            <span>13:00 - 15:00</span>
+                        </div>
+                        <div class="program-content">
+                            <div class="program-header">
+                                <h4 class="program-title">Sertanejo & Cia</h4>
+                                <div class="program-status featured">
+                                    <i class="bi bi-star-fill"></i>
+                                    <span>DESTAQUE</span>
+                                </div>
+                            </div>
+                            <div class="program-presenter">
+                                <img src="imagens/programacao5.png" alt="programação 5" class="presenter-avatar">
+                                <div class="presenter-info">
+                                    <span class="presenter-name">Fernanda Costa</span>
+                                    <span class="presenter-role">Especialista em Sertanejo</span>
+                                </div>
+                            </div>
+                            <p class="program-description">O melhor do sertanejo universitário, raiz e modão! Sucessos atuais, clássicos inesquecíveis e lançamentos exclusivos.</p>
+                            <div class="program-tags">
+                                <span class="program-tag sertanejo">
+                                    <i class="bi bi-music-note"></i>Sertanejo
+                                </span>
+                                <span class="program-tag brazil">
+                                    <i class="bi bi-flag"></i>Nacional
+                                </span>
+                            </div>
+                            <div class="program-actions">
+                                <button class="btn btn-warning btn-sm">
+                                    <i class="bi bi-star me-1"></i>Programa Destaque
+                                </button>
+                                <button class="btn btn-outline-secondary btn-sm">
+                                    <i class="bi bi-heart me-1"></i>Favoritar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="program-card evening">
+                        <div class="program-time">
+                            <i class="bi bi-clock"></i>
+                            <span>19:00 - 21:00</span>
+                        </div>
+                        <div class="program-content">
+                            <div class="program-header">
+                                <h4 class="program-title">Flashback Total</h4>
+                                <div class="program-status scheduled">
+                                    <i class="bi bi-calendar-check"></i>
+                                    <span>AGENDADO</span>
+                                </div>
+                            </div>
+                            <div class="program-presenter">
+                                <img src="imagens/programacao7.png" alt="programação 7" class="presenter-avatar">
+                                <div class="presenter-info">
+                                    <span class="presenter-name">DJ Marcos</span>
+                                    <span class="presenter-role">Especialista em Clássicos</span>
+                                </div>
+                            </div>
+                            <p class="program-description">Uma viagem no tempo! Os maiores sucessos dos anos 80, 90 e 2000. Rock, pop, dance e todos os hits que marcaram época.</p>
+                            <div class="program-tags">
+                                <span class="program-tag retro">
+                                    <i class="bi bi-clock-history"></i>Retrô
+                                </span>
+                                <span class="program-tag classics">
+                                    <i class="bi bi-gem"></i>Clássicos
+                                </span>
+                            </div>
+                            <div class="program-actions">
+                                <button class="btn btn-outline-primary btn-sm">
+                                    <i class="bi bi-bell me-1"></i>Lembrar-me
+                                </button>
+                                <button class="btn btn-outline-secondary btn-sm">
+                                    <i class="bi bi-heart me-1"></i>Favoritar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane fade" id="pills-quarta" role="tabpanel" aria-labelledby="pills-quarta-tab" tabindex="0">
+                <div class="day-header mb-4">
+                    <h3 class="day-title">
+                        <i class="bi bi-calendar3 me-2"></i>Quarta-feira
+                    </h3>
+                </div>
+                
+                <div class="programs-grid">
+                    <div class="program-card morning">
+                        <div class="program-time">
+                            <i class="bi bi-clock"></i>
+                            <span>07:30 - 09:30</span>
+                        </div>
+                        <div class="program-content">
+                            <div class="program-header">
+                                <h4 class="program-title">Quarta Informativa</h4>
+                                <div class="program-status scheduled">
+                                    <i class="bi bi-calendar-check"></i>
+                                    <span>AGENDADO</span>
+                                </div>
+                            </div>
+                            <div class="program-presenter">
+                                <img src="imagens/programacao6.png" alt="programação 6" class="presenter-avatar">
+                                <div class="presenter-info">
+                                    <span class="presenter-name">Lucas Ferreira</span>
+                                    <span class="presenter-role">Jornalista</span>
+                                </div>
+                            </div>
+                            <p class="program-description">Meio da semana com as principais notícias, previsão do tempo e informações importantes para seu dia.</p>
+                            <div class="program-tags">
+                                <span class="program-tag news">
+                                    <i class="bi bi-newspaper"></i>Notícias
+                                </span>
+                                <span class="program-tag info">
+                                    <i class="bi bi-info-circle"></i>Informativo
+                                </span>
+                            </div>
+                            <div class="program-actions">
+                                <button class="btn btn-outline-primary btn-sm">
+                                    <i class="bi bi-bell me-1"></i>Lembrar-me
+                                </button>
+                                <button class="btn btn-outline-secondary btn-sm">
+                                    <i class="bi bi-share me-1"></i>Compartilhar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="program-card afternoon">
+                        <div class="program-time">
+                            <i class="bi bi-clock"></i>
+                            <span>12:00 - 14:00</span>
+                        </div>
+                        <div class="program-content">
+                            <div class="program-header">
+                                <h4 class="program-title">Almoço Musical</h4>
+                                <div class="program-status featured">
+                                    <i class="bi bi-star-fill"></i>
+                                    <span>DESTAQUE</span>
+                                </div>
+                            </div>
+                            <div class="program-presenter">
+                                <img src="imagens/programacao8.png" alt="programação 8" class="presenter-avatar">
+                                <div class="presenter-info">
+                                    <span class="presenter-name">Patricia Lima</span>
+                                    <span class="presenter-role">Apresentadora Musical</span>
+                                </div>
+                            </div>
+                            <p class="program-description">Músicas relaxantes e alegres para acompanhar seu almoço. MPB, jazz e sucessos internacionais.</p>
+                            <div class="program-tags">
+                                <span class="program-tag music">
+                                    <i class="bi bi-music-note"></i>MPB
+                                </span>
+                                <span class="program-tag relax">
+                                    <i class="bi bi-cup-hot"></i>Relaxante
+                                </span>
+                            </div>
+                            <div class="program-actions">
+                                <button class="btn btn-warning btn-sm">
+                                    <i class="bi bi-star me-1"></i>Programa Destaque
+                                </button>
+                                <button class="btn btn-outline-secondary btn-sm">
+                                    <i class="bi bi-heart me-1"></i>Favoritar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="program-card evening">
+                        <div class="program-time">
+                            <i class="bi bi-clock"></i>
+                            <span>17:30 - 19:30</span>
+                        </div>
+                        <div class="program-content">
+                            <div class="program-header">
+                                <h4 class="program-title">Quarta Alternativa</h4>
+                                <div class="program-status scheduled">
+                                    <i class="bi bi-calendar-check"></i>
+                                    <span>AGENDADO</span>
+                                </div>
+                            </div>
+                            <div class="program-presenter">
+                                <img src="imagens/joao.png" alt="João Oliveira" class="presenter-avatar">
+                                <div class="presenter-info">
+                                    <span class="presenter-name">João Oliveira</span>
+                                    <span class="presenter-role">DJ Especialista</span>
+                                </div>
+                            </div>
+                            <p class="program-description">Rock alternativo, indie e música eletrônica. Descubra novos artistas e sons diferenciados.</p>
+                            <div class="program-tags">
+                                <span class="program-tag alternative">
+                                    <i class="bi bi-lightning"></i>Alternativo
+                                </span>
+                                <span class="program-tag indie">
+                                    <i class="bi bi-vinyl"></i>Indie
+                                </span>
+                            </div>
+                            <div class="program-actions">
+                                <button class="btn btn-outline-primary btn-sm">
+                                    <i class="bi bi-bell me-1"></i>Lembrar-me
+                                </button>
+                                <button class="btn btn-outline-secondary btn-sm">
+                                    <i class="bi bi-heart me-1"></i>Favoritar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-pane fade" id="pills-quinta" role="tabpanel" aria-labelledby="pills-quinta-tab" tabindex="0">
+                <div class="day-header mb-4">
+                    <h3 class="day-title">
+                        <i class="bi bi-calendar3 me-2"></i>Quinta-feira
+                    </h3>
+                </div>
+                
+                <div class="programs-grid">
+                    <div class="program-card morning">
+                        <div class="program-time">
+                            <i class="bi bi-clock"></i>
+                            <span>07:00 - 09:00</span>
+                        </div>
+                        <div class="program-content">
+                            <div class="program-header">
+                                <h4 class="program-title">Café da Manhã Musical</h4>
+                                <div class="program-status scheduled">
+                                    <i class="bi bi-calendar-check"></i>
+                                    <span>AGENDADO</span>
+                                </div>
+                            </div>
+                            <div class="program-presenter">
+                                <img src="imagens/maria.png" alt="Maria Silva" class="presenter-avatar">
+                                <div class="presenter-info">
+                                    <span class="presenter-name">Maria Silva</span>
+                                    <span class="presenter-role">Apresentadora</span>
+                                </div>
+                            </div>
+                            <p class="program-description">Começe sua quinta-feira com as melhores músicas brasileiras e internacionais. MPB, rock nacional e clássicos atemporais.</p>
+                            <div class="program-tags">
+                                <span class="program-tag music">
+                                    <i class="bi bi-music-note"></i>MPB
+                                </span>
+                                <span class="program-tag brazil">
+                                    <i class="bi bi-flag"></i>Nacional
+                                </span>
+                            </div>
+                            <div class="program-actions">
+                                <button class="btn btn-outline-primary btn-sm">
+                                    <i class="bi bi-bell me-1"></i>Lembrar-me
+                                </button>
+                                <button class="btn btn-outline-secondary btn-sm">
+                                    <i class="bi bi-heart me-1"></i>Favoritar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="program-card afternoon">
+                        <div class="program-time">
+                            <i class="bi bi-clock"></i>
+                            <span>14:00 - 16:00</span>
+                        </div>
+                        <div class="program-content">
+                            <div class="program-header">
+                                <h4 class="program-title">Papo de Quinta</h4>
+                                <div class="program-status scheduled">
+                                    <i class="bi bi-calendar-check"></i>
+                                    <span>AGENDADO</span>
+                                </div>
+                            </div>
+                            <div class="program-presenter">
+                                <img src="imagens/joao.png" alt="Carlos Roberto" class="presenter-avatar">
+                                <div class="presenter-info">
+                                    <span class="presenter-name">Carlos Roberto</span>
+                                    <span class="presenter-role">Locutor e Jornalista</span>
+                                </div>
+                            </div>
+                            <p class="program-description">Debates sobre atualidades, entrevistas com personalidades e discussão de temas relevantes. Participe pelo WhatsApp!</p>
+                            <div class="program-tags">
+                                <span class="program-tag talk">
+                                    <i class="bi bi-chat-text"></i>Talk Show
+                                </span>
+                                <span class="program-tag interactive">
+                                    <i class="bi bi-telephone"></i>Interativo
+                                </span>
+                            </div>
+                            <div class="program-actions">
+                                <button class="btn btn-outline-primary btn-sm">
+                                    <i class="bi bi-bell me-1"></i>Lembrar-me
+                                </button>
+                                <button class="btn btn-outline-secondary btn-sm">
+                                    <i class="bi bi-share me-1"></i>Compartilhar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="program-card evening">
+                        <div class="program-time">
+                            <i class="bi bi-clock"></i>
+                            <span>20:00 - 22:00</span>
+                        </div>
+                        <div class="program-content">
+                            <div class="program-header">
+                                <h4 class="program-title">Quinta Musical</h4>
+                                <div class="program-status scheduled">
+                                    <i class="bi bi-calendar-check"></i>
+                                    <span>AGENDADO</span>
+                                </div>
+                            </div>
+                            <div class="program-presenter">
+                                <img src="imagens/ana.png" alt="Ana Santos" class="presenter-avatar">
+                                <div class="presenter-info">
+                                    <span class="presenter-name">Ana Santos</span>
+                                    <span class="presenter-role">DJ</span>
+                                </div>
+                            </div>
+                            <p class="program-description">O melhor da música internacional e nacional para embalar sua quinta à noite. Pop, rock e sucessos atuais.</p>
+                            <div class="program-tags">
+                                <span class="program-tag music">
+                                    <i class="bi bi-music-note"></i>Música
+                                </span>
+                                <span class="program-tag hits">
+                                    <i class="bi bi-star"></i>Hits
+                                </span>
+                            </div>
+                            <div class="program-actions">
+                                <button class="btn btn-outline-primary btn-sm">
+                                    <i class="bi bi-bell me-1"></i>Lembrar-me
+                                </button>
+                                <button class="btn btn-outline-secondary btn-sm">
+                                    <i class="bi bi-heart me-1"></i>Favoritar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-pane fade" id="pills-sexta" role="tabpanel" aria-labelledby="pills-sexta-tab" tabindex="0">
+                <div class="day-header mb-4">
+                    <h3 class="day-title">
+                        <i class="bi bi-calendar3 me-2"></i>Sexta-feira
+                        <span class="day-date">Fim de Semana</span>
+                    </h3>
+                </div>
+                <div class="programs-grid">
+                    <div class="program-card morning">
+                        <div class="program-time">
+                            <i class="bi bi-clock"></i>
+                            <span>08:00 - 10:00</span>
+                        </div>
+                        <div class="program-content">
+                            <div class="program-header">
+                                <h4 class="program-title">Sexta Animada</h4>
+                                <div class="program-status scheduled">
+                                    <i class="bi bi-calendar-check"></i>
+                                    <span>AGENDADO</span>
+                                </div>
+                            </div>
+                            <div class="program-presenter">
+                                <img src="imagens/joao.png" alt="João Oliveira" class="presenter-avatar">
+                                <div class="presenter-info">
+                                    <span class="presenter-name">João Oliveira</span>
+                                    <span class="presenter-role">Locutor</span>
+                                </div>
+                            </div>
+                            <p class="program-description">Começe a sexta-feira com muita energia! Pop internacional, dançante e os maiores hits para embalar seu dia.</p>
+                            <div class="program-tags">
+                                <span class="program-tag dance">
+                                    <i class="bi bi-music-note-beamed"></i>Dançante
+                                </span>
+                                <span class="program-tag hits">
+                                    <i class="bi bi-trophy"></i>Top Hits
+                                </span>
+                            </div>
+                            <div class="program-actions">
+                                <button class="btn btn-outline-primary btn-sm">
+                                    <i class="bi bi-bell me-1"></i>Lembrar-me
+                                </button>
+                                <button class="btn btn-outline-secondary btn-sm">
+                                    <i class="bi bi-heart me-1"></i>Favoritar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="program-card afternoon">
+                        <div class="program-time">
+                            <i class="bi bi-clock"></i>
+                            <span>15:00 - 17:00</span>
+                        </div>
+                        <div class="program-content">
+                            <div class="program-header">
+                                <h4 class="program-title">Happy Hour Musical</h4>
+                                <div class="program-status featured">
+                                    <i class="bi bi-star-fill"></i>
+                                    <span>DESTAQUE</span>
+                                </div>
+                            </div>
+                            <div class="program-presenter">
+                                <img src="imagens/maria.png" alt="Marina Santos" class="presenter-avatar">
+                                <div class="presenter-info">
+                                    <span class="presenter-name">Marina Santos</span>
+                                    <span class="presenter-role">DJ Residente</span>
+                                </div>
+                            </div>
+                            <p class="program-description">O melhor happy hour da rádio! Músicas para relaxar após o trabalho, sugestões de eventos e promoções especiais.</p>
+                            <div class="program-tags">
+                                <span class="program-tag chill">
+                                    <i class="bi bi-cup-hot"></i>Relaxante
+                                </span>
+                                <span class="program-tag promo">
+                                    <i class="bi bi-gift"></i>Promoções
+                                </span>
+                            </div>
+                            <div class="program-actions">
+                                <button class="btn btn-warning btn-sm">
+                                    <i class="bi bi-star me-1"></i>Programa Destaque
+                                </button>
+                                <button class="btn btn-outline-secondary btn-sm">
+                                    <i class="bi bi-share me-1"></i>Compartilhar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="program-card evening party">
+                        <div class="program-time">
+                            <i class="bi bi-clock"></i>
+                            <span>21:00 - 00:00</span>
+                        </div>
+                        <div class="program-content">
+                            <div class="program-header">
+                                <h4 class="program-title">Balada RadioWix</h4>
+                                <div class="program-status live-special">
+                                    <i class="bi bi-broadcast"></i>
+                                    <span>AO VIVO</span>
+                                </div>
+                            </div>
+                            <div class="program-presenter">
+                                <img src="imagens/ana.png" alt="DJ Alex" class="presenter-avatar">
+                                <div class="presenter-info">
+                                    <span class="presenter-name">DJ Alex</span>
+                                    <span class="presenter-role">DJ Profissional</span>
+                                </div>
+                            </div>
+                            <p class="program-description">A balada começa na rádio! Eletrônica, house, funk e tudo que toca nas melhores casas noturnas. Esquenta para o fim de semana!</p>
+                            <div class="program-tags">
+                                <span class="program-tag electronic">
+                                    <i class="bi bi-lightning"></i>Eletrônica
+                                </span>
+                                <span class="program-tag party">
+                                    <i class="bi bi-balloon"></i>Festa
+                                </span>
+                                <span class="program-tag live">
+                                    <i class="bi bi-broadcast-pin"></i>Ao Vivo
+                                </span>
+                            </div>
+                            <div class="program-actions">
+                                <button class="btn btn-danger btn-sm">
+                                    <i class="bi bi-broadcast me-1"></i>Ouvir Ao Vivo
+                                </button>
+                                <button class="btn btn-outline-light btn-sm">
+                                    <i class="bi bi-heart me-1"></i>Favoritar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-pane fade" id="pills-sabado" role="tabpanel" aria-labelledby="pills-sabado-tab" tabindex="0">
+                <div class="day-header mb-4">
+                    <h3 class="day-title">
+                        <i class="bi bi-calendar3 me-2"></i>Sábado
+                        <span class="day-date">Fim de Semana</span>
+                    </h3>
+                </div>
+                
+                <div class="programs-grid">
+                    <div class="program-card morning">
+                        <div class="program-time">
+                            <i class="bi bi-clock"></i>
+                            <span>09:00 - 11:00</span>
+                        </div>
+                        <div class="program-content">
+                            <div class="program-header">
+                                <h4 class="program-title">Sábado Relax</h4>
+                                <div class="program-status scheduled">
+                                    <i class="bi bi-calendar-check"></i>
+                                    <span>AGENDADO</span>
+                                </div>
+                            </div>
+                            <div class="program-presenter">
+                                <img src="imagens/maria.png" alt="Laura Mendes" class="presenter-avatar">
+                                <div class="presenter-info">
+                                    <span class="presenter-name">Laura Mendes</span>
+                                    <span class="presenter-role">Apresentadora</span>
+                                </div>
+                            </div>
+                            <p class="program-description">Começe o sábado com tranquilidade! Jazz, bossa nova e músicas relaxantes para um despertar suave no fim de semana.</p>
+                            <div class="program-tags">
+                                <span class="program-tag jazz">
+                                    <i class="bi bi-music-note"></i>Jazz
+                                </span>
+                                <span class="program-tag relax">
+                                    <i class="bi bi-cup-hot"></i>Relaxante
+                                </span>
+                            </div>
+                            <div class="program-actions">
+                                <button class="btn btn-outline-primary btn-sm">
+                                    <i class="bi bi-bell me-1"></i>Lembrar-me
+                                </button>
+                                <button class="btn btn-outline-secondary btn-sm">
+                                    <i class="bi bi-heart me-1"></i>Favoritar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="program-card afternoon">
+                        <div class="program-time">
+                            <i class="bi bi-clock"></i>
+                            <span>14:00 - 17:00</span>
+                        </div>
+                        <div class="program-content">
+                            <div class="program-header">
+                                <h4 class="program-title">Tarde de Esportes</h4>
+                                <div class="program-status featured">
+                                    <i class="bi bi-star-fill"></i>
+                                    <span>DESTAQUE</span>
+                                </div>
+                            </div>
+                            <div class="program-presenter">
+                                <img src="imagens/joao.png" alt="Rafael Sports" class="presenter-avatar">
+                                <div class="presenter-info">
+                                    <span class="presenter-name">Rafael Sports</span>
+                                    <span class="presenter-role">Comentarista Esportivo</span>
+                                </div>
+                            </div>
+                            <p class="program-description">Cobertura completa do futebol brasileiro e internacional. Resultados, análises e tudo sobre o mundo dos esportes.</p>
+                            <div class="program-tags">
+                                <span class="program-tag sports">
+                                    <i class="bi bi-trophy"></i>Esportes
+                                </span>
+                                <span class="program-tag football">
+                                    <i class="bi bi-life-preserver"></i>Futebol
+                                </span>
+                            </div>
+                            <div class="program-actions">
+                                <button class="btn btn-warning btn-sm">
+                                    <i class="bi bi-star me-1"></i>Programa Destaque
+                                </button>
+                                <button class="btn btn-outline-secondary btn-sm">
+                                    <i class="bi bi-share me-1"></i>Compartilhar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="program-card evening party">
+                        <div class="program-time">
+                            <i class="bi bi-clock"></i>
+                            <span>19:00 - 22:00</span>
+                        </div>
+                        <div class="program-content">
+                            <div class="program-header">
+                                <h4 class="program-title">Noite do Rock</h4>
+                                <div class="program-status scheduled">
+                                    <i class="bi bi-calendar-check"></i>
+                                    <span>AGENDADO</span>
+                                </div>
+                            </div>
+                            <div class="program-presenter">
+                                <img src="imagens/ana.png" alt="DJ Rock" class="presenter-avatar">
+                                <div class="presenter-info">
+                                    <span class="presenter-name">DJ Rock</span>
+                                    <span class="presenter-role">Especialista em Rock</span>
+                                </div>
+                            </div>
+                            <p class="program-description">A melhor seleção de rock clássico, hard rock e metal. Dos anos 70 aos dias atuais, só o que há de melhor no rock!</p>
+                            <div class="program-tags">
+                                <span class="program-tag rock">
+                                    <i class="bi bi-disc"></i>Rock
+                                </span>
+                                <span class="program-tag classics">
+                                    <i class="bi bi-gem"></i>Clássicos
+                                </span>
+                            </div>
+                            <div class="program-actions">
+                                <button class="btn btn-outline-primary btn-sm">
+                                    <i class="bi bi-bell me-1"></i>Lembrar-me
+                                </button>
+                                <button class="btn btn-outline-secondary btn-sm">
+                                    <i class="bi bi-heart me-1"></i>Favoritar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-pane fade" id="pills-domingo" role="tabpanel" aria-labelledby="pills-domingo-tab" tabindex="0">
+                <div class="day-header mb-4">
+                    <h3 class="day-title">
+                        <i class="bi bi-calendar3 me-2"></i>Domingo
+                    </h3>
+                </div>
+                
+                <div class="programs-grid">
+                    <div class="program-card morning">
+                        <div class="program-time">
+                            <i class="bi bi-clock"></i>
+                            <span>10:00 - 12:00</span>
+                        </div>
+                        <div class="program-content">
+                            <div class="program-header">
+                                <h4 class="program-title">Domingo Gospel</h4>
+                                <div class="program-status scheduled">
+                                    <i class="bi bi-calendar-check"></i>
+                                    <span>AGENDADO</span>
+                                </div>
+                            </div>
+                            <div class="program-presenter">
+                                <img src="imagens/maria.png" alt="Maria Silva" class="presenter-avatar">
+                                <div class="presenter-info">
+                                    <span class="presenter-name">Maria Silva</span>
+                                    <span class="presenter-role">Apresentadora</span>
+                                </div>
+                            </div>
+                            <p class="program-description">Comece seu domingo com música gospel, reflexões inspiradoras e mensagens de esperança e fé.</p>
+                            <div class="program-tags">
+                                <span class="program-tag gospel">
+                                    <i class="bi bi-music-note"></i>Gospel
+                                </span>
+                                <span class="program-tag spiritual">
+                                    <i class="bi bi-heart"></i>Espiritual
+                                </span>
+                            </div>
+                            <div class="program-actions">
+                                <button class="btn btn-outline-primary btn-sm">
+                                    <i class="bi bi-bell me-1"></i>Lembrar-me
+                                </button>
+                                <button class="btn btn-outline-secondary btn-sm">
+                                    <i class="bi bi-heart me-1"></i>Favoritar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="program-card afternoon">
+                        <div class="program-time">
+                            <i class="bi bi-clock"></i>
+                            <span>14:00 - 16:00</span>
+                        </div>
+                        <div class="program-content">
+                            <div class="program-header">
+                                <h4 class="program-title">Domingo em Família</h4>
+                                <div class="program-status featured">
+                                    <i class="bi bi-star-fill"></i>
+                                    <span>DESTAQUE</span>
+                                </div>
+                            </div>
+                            <div class="program-presenter">
+                                <img src="imagens/ana.png" alt="Ana Santos" class="presenter-avatar">
+                                <div class="presenter-info">
+                                    <span class="presenter-name">Ana Santos</span>
+                                    <span class="presenter-role">Apresentadora Familiar</span>
+                                </div>
+                            </div>
+                            <p class="program-description">Músicas para toda família, jogos interativos, dicas de atividades e entretenimento para um domingo especial.</p>
+                            <div class="program-tags">
+                                <span class="program-tag family">
+                                    <i class="bi bi-people"></i>Família
+                                </span>
+                                <span class="program-tag interactive">
+                                    <i class="bi bi-controller"></i>Interativo
+                                </span>
+                            </div>
+                            <div class="program-actions">
+                                <button class="btn btn-warning btn-sm">
+                                    <i class="bi bi-star me-1"></i>Programa Destaque
+                                </button>
+                                <button class="btn btn-outline-secondary btn-sm">
+                                    <i class="bi bi-share me-1"></i>Compartilhar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="program-card evening">
+                        <div class="program-time">
+                            <i class="bi bi-clock"></i>
+                            <span>18:00 - 20:00</span>
+                        </div>
+                        <div class="program-content">
+                            <div class="program-header">
+                                <h4 class="program-title">Domingo Clássico</h4>
+                                <div class="program-status scheduled">
+                                    <i class="bi bi-calendar-check"></i>
+                                    <span>AGENDADO</span>
+                                </div>
+                            </div>
+                            <div class="program-presenter">
+                                <img src="imagens/joao.png" alt="João Oliveira" class="presenter-avatar">
+                                <div class="presenter-info">
+                                    <span class="presenter-name">João Oliveira</span>
+                                    <span class="presenter-role">Especialista em Clássicos</span>
+                                </div>
+                            </div>
+                            <p class="program-description">Encerre o fim de semana com os clássicos atemporais. Música erudita, jazz clássico e obras que atravessaram gerações.</p>
+                            <div class="program-tags">
+                                <span class="program-tag classical">
+                                    <i class="bi bi-music-note-beamed"></i>Clássicos
+                                </span>
+                                <span class="program-tag culture">
+                                    <i class="bi bi-palette"></i>Cultura
+                                </span>
+                            </div>
+                            <div class="program-actions">
+                                <button class="btn btn-outline-primary btn-sm">
+                                    <i class="bi bi-bell me-1"></i>Lembrar-me
+                                </button>
+                                <button class="btn btn-outline-secondary btn-sm">
+                                    <i class="bi bi-heart me-1"></i>Favoritar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+ 
+    <!-- Footer -->
+    <footer class="bg-primary text-white pt-5 pb-3 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="fw-bold mb-3">
+                        <i class="bi bi-broadcast-pin me-2"></i>RadioWix
+                    </h5>
+                    <p class="text-white-50 mb-3">
+                        Sua estação de rádio digital favorita. Música, podcasts e entretenimento de qualidade para todos os momentos.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-white-50 fs-4" aria-label="Facebook" title="Facebook">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                        <a href="#" class="text-white-50 fs-4" aria-label="Instagram" title="Instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                        <a href="#" class="text-white-50 fs-4" aria-label="Twitter" title="Twitter">
+                            <i class="bi bi-twitter"></i>
+                        </a>
+                        <a href="#" class="text-white-50 fs-4" aria-label="YouTube" title="YouTube">
+                            <i class="bi bi-youtube"></i>
+                        </a>
+                        <a href="#" class="text-white-50 fs-4" aria-label="Spotify" title="Spotify">
+                            <i class="bi bi-spotify"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="fw-bold mb-3">Navegação</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <a href="index.html" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-house me-1"></i>Home
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="programacao.html" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-calendar3 me-1"></i>Programação
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="podcasts.html" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-headphones me-1"></i>Podcasts
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="locutores.html" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-people me-1"></i>Locutores
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h6 class="fw-bold mb-3">Ouça em</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <a href="#" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-spotify me-2"></i>Spotify
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-apple me-2"></i>Apple Podcasts
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-google me-2"></i>Google Podcasts
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-rss me-2"></i>Feed RSS
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 mb-4">
+                    <h6 class="fw-bold mb-3">Contato</h6>
+                    <ul class="list-unstyled text-white-50">
+                        <li class="mb-2">
+                            <i class="bi bi-envelope me-2"></i>contato@radiowix.com
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-telephone me-2"></i>(11) 99999-9999
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-geo-alt me-2"></i>São Paulo, SP
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-clock me-2"></i>24h no ar
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <hr class="border-white-50 my-4">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-white-50 mb-0">
+                        &copy; 2025 RadioWix. Todos os direitos reservados.
+                    </p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <small class="text-white-50">
+                        <a href="politica-privacidade.html" class="text-white-50 text-decoration-none me-3">Política de Privacidade</a>
+                        <a href="#" class="text-white-50 text-decoration-none">Termos de Uso</a>
+                    </small>
+                </div>
+            </div>
+            <div class="row mt-2">
+                <div class="col-12 text-center">
+                    <small class="text-white-50" style="opacity: 0.7; font-size: 0.75rem;">
+                        <i class="bi bi-mortarboard me-1"></i>Projeto desenvolvido para fins acadêmicos
+                    </small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Controlador Global de Áudio -->
+    <script src="js/audio-controller.js"></script>
+</body>
+</html>

@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Locutores - RadioWix</title>
+    <!-- Bootstrap CSS Local -->
+    <link href="node_modules/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons Local -->
+    <link href="node_modules/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- CSS Customizado -->
+    <link href="estilos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <img src="imagens/logo.png" alt="RadioWix" width="40" height="40" class="me-2">
+                RadioWix
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <i class="bi bi-house me-1"></i>Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="podcasts.html">
+                            <i class="bi bi-headphones me-1"></i>Podcasts
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="programacao.html">
+                            <i class="bi bi-calendar3 me-1"></i>Programação
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html">
+                            <i class="bi bi-newspaper me-1"></i>Notícias
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contato.html">
+                            <i class="bi bi-envelope me-1"></i>Contato
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="locutores.html">
+                            <i class="bi bi-people me-1"></i>Locutores
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="sobre.html">
+                            <i class="bi bi-info-circle me-1"></i>Sobre
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section mb-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="hero-content">
+                        <i class="bi bi-mic hero-icon mb-3"></i>
+                        <h1 class="hero-title mb-3">Nossos Locutores</h1>
+                        <p class="hero-subtitle mb-4">Conheça as vozes que fazem a RadioWix única! Profissionais apaixonados pela comunicação e música.</p>
+                        <div class="hero-stats row">
+                            <div class="col-md-4">
+                                <div class="stat-card">
+                                    <i class="bi bi-people"></i>
+                                    <h3>5+</h3>
+                                    <p>Locutores</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="stat-card">
+                                    <i class="bi bi-broadcast"></i>
+                                    <h3>10+</h3>
+                                    <p>Programas</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="stat-card">
+                                    <i class="bi bi-heart"></i>
+                                    <h3>15</h3>
+                                    <p>Anos</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <!-- Seção Principal dos Locutores -->
+        <section class="presenters-section mb-5">
+            <div class="row g-4">
+                <!-- Maria Silva -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="presenter-card">
+                        <div class="presenter-image">
+                            <img src="imagens/maria.png" alt="Maria Silva" class="img-fluid">
+                            <div class="presenter-overlay">
+                                <div class="presenter-status live">
+                                    <i class="bi bi-broadcast"></i>
+                                    <span>NO AR AGORA</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="presenter-content">
+                            <div class="presenter-header">
+                                <h3 class="presenter-name">Maria Silva</h3>
+                                <span class="presenter-role">Apresentadora Principal</span>
+                            </div>
+                            <div class="presenter-program">
+                                <i class="bi bi-mic me-2"></i>
+                                <span class="program-name">Despertar Positivo</span>
+                                <span class="program-time">08:00 - 10:00</span>
+                            </div>
+                            <p class="presenter-bio">Com sua voz cativante e energia contagiante, Maria ilumina suas manhãs com o melhor do Pop e Rock dos anos 80 e 90. Especialista em notícias leves e curiosidades.</p>
+                            <div class="presenter-specialties">
+                                <span class="specialty-tag music">
+                                    <i class="bi bi-music-note"></i>Música
+                                </span>
+                                <span class="specialty-tag news">
+                                    <i class="bi bi-newspaper"></i>Notícias
+                                </span>
+                            </div>
+                            <div class="presenter-social">
+                                <a href="#" class="social-link instagram">
+                                    <i class="bi bi-instagram"></i>
+                                </a>
+                                <a href="#" class="social-link facebook">
+                                    <i class="bi bi-facebook"></i>
+                                </a>
+                                <a href="#" class="social-link twitter">
+                                    <i class="bi bi-twitter"></i>
+                                </a>
+                            </div>
+                            <div class="presenter-actions">
+                                <button class="btn btn-primary btn-sm">
+                                    <i class="bi bi-play-fill me-1"></i>Ouvir Agora
+                                </button>
+                                <button class="btn btn-outline-secondary btn-sm">
+                                    <i class="bi bi-heart me-1"></i>Seguir
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- João Oliveira -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="presenter-card">
+                        <div class="presenter-image">
+                            <img src="imagens/joao.png" alt="João Oliveira" class="img-fluid">
+                            <div class="presenter-overlay">
+                                <div class="presenter-status upcoming">
+                                    <i class="bi bi-clock-history"></i>
+                                    <span>PRÓXIMO</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="presenter-content">
+                            <div class="presenter-header">
+                                <h3 class="presenter-name">João Oliveira</h3>
+                                <span class="presenter-role">Especialista em Tecnologia</span>
+                            </div>
+                            <div class="presenter-program">
+                                <i class="bi bi-cpu me-2"></i>
+                                <span class="program-name">Bate Papo Tech</span>
+                                <span class="program-time">10:00 - 12:00</span>
+                            </div>
+                            <p class="presenter-bio">João é o guru da tecnologia na RadioWix. Com vasta experiência no setor, ele mantém você atualizado sobre as últimas inovações e tendências do mundo digital.</p>
+                            <div class="presenter-specialties">
+                                <span class="specialty-tag tech">
+                                    <i class="bi bi-cpu"></i>Tecnologia
+                                </span>
+                                <span class="specialty-tag interactive">
+                                    <i class="bi bi-chat-dots"></i>Interativo
+                                </span>
+                            </div>
+                            <div class="presenter-social">
+                                <a href="#" class="social-link linkedin">
+                                    <i class="bi bi-linkedin"></i>
+                                </a>
+                                <a href="#" class="social-link twitter">
+                                    <i class="bi bi-twitter"></i>
+                                </a>
+                                <a href="#" class="social-link globe">
+                                    <i class="bi bi-globe"></i>
+                                </a>
+                            </div>
+                            <div class="presenter-actions">
+                                <button class="btn btn-outline-primary btn-sm">
+                                    <i class="bi bi-bell me-1"></i>Lembrar-me
+                                </button>
+                                <button class="btn btn-outline-secondary btn-sm">
+                                    <i class="bi bi-heart me-1"></i>Seguir
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ana Costa -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="presenter-card">
+                        <div class="presenter-image">
+                            <img src="imagens/ana.png" alt="Ana Costa" class="img-fluid">
+                            <div class="presenter-overlay">
+                                <div class="presenter-status scheduled">
+                                    <i class="bi bi-calendar-check"></i>
+                                    <span>AGENDADO</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="presenter-content">
+                            <div class="presenter-header">
+                                <h3 class="presenter-name">Ana Costa</h3>
+                                <span class="presenter-role">Produtora Musical</span>
+                            </div>
+                            <div class="presenter-program">
+                                <i class="bi bi-music-note-beamed me-2"></i>
+                                <span class="program-name">Hora do Rush</span>
+                                <span class="program-time">18:00 - 20:00</span>
+                            </div>
+                            <p class="presenter-bio">Ana é nossa especialista em curadoria musical. Com formação em produção musical, ela seleciona os melhores hits para acompanhar você no trânsito de volta para casa.</p>
+                            <div class="presenter-specialties">
+                                <span class="specialty-tag music">
+                                    <i class="bi bi-music-note"></i>Música
+                                </span>
+                                <span class="specialty-tag hits">
+                                    <i class="bi bi-star"></i>Hits
+                                </span>
+                            </div>
+                            <div class="presenter-social">
+                                <a href="#" class="social-link instagram">
+                                    <i class="bi bi-instagram"></i>
+                                </a>
+                                <a href="#" class="social-link facebook">
+                                    <i class="bi bi-facebook"></i>
+                                </a>
+                                <a href="#" class="social-link spotify">
+                                    <i class="bi bi-spotify"></i>
+                                </a>
+                            </div>
+                            <div class="presenter-actions">
+                                <button class="btn btn-outline-primary btn-sm">
+                                    <i class="bi bi-bell me-1"></i>Lembrar-me
+                                </button>
+                                <button class="btn btn-outline-secondary btn-sm">
+                                    <i class="bi bi-heart me-1"></i>Seguir
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Estatísticas -->
+        <section class="stats-section mb-5">
+            <div class="row">
+                <div class="col-12">
+                    <div class="stats-card">
+                        <div class="row text-center">
+                            <div class="col-md-3 col-6">
+                                <div class="stat-item">
+                                    <i class="bi bi-clock-history"></i>
+                                    <h3>24h</h3>
+                                    <p>Programação</p>
+                                </div>
+                            </div>
+                            <div class="col-md-3 col-6">
+                                <div class="stat-item">
+                                    <i class="bi bi-people"></i>
+                                    <h3>50K+</h3>
+                                    <p>Ouvintes</p>
+                                </div>
+                            </div>
+                            <div class="col-md-3 col-6">
+                                <div class="stat-item">
+                                    <i class="bi bi-music-note"></i>
+                                    <h3>1000+</h3>
+                                    <p>Músicas/Dia</p>
+                                </div>
+                            </div>
+                            <div class="col-md-3 col-6">
+                                <div class="stat-item">
+                                    <i class="bi bi-award"></i>
+                                    <h3>15</h3>
+                                    <p>Anos</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Call to Action -->
+        <section class="cta-section">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="cta-content">
+                        <h2>Quer Fazer Parte da Nossa Equipe?</h2>
+                        <p>Estamos sempre em busca de novos talentos para integrar nossa família RadioWix</p>
+                        <div class="cta-buttons">
+                            <a href="contato.html" class="btn btn-primary btn-lg me-3">
+                                <i class="bi bi-envelope me-2"></i>Entre em Contato
+                            </a>
+                            <a href="programacao.html" class="btn btn-outline-primary btn-lg">
+                                <i class="bi bi-calendar3 me-2"></i>Ver Programação
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white pt-5 pb-3 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="fw-bold mb-3">
+                        <i class="bi bi-broadcast-pin me-2"></i>RadioWix
+                    </h5>
+                    <p class="text-white-50 mb-3">
+                        Sua estação de rádio digital favorita. Música, podcasts e entretenimento de qualidade para todos os momentos.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-white-50 fs-4" aria-label="Facebook" title="Facebook">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                        <a href="#" class="text-white-50 fs-4" aria-label="Instagram" title="Instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                        <a href="#" class="text-white-50 fs-4" aria-label="Twitter" title="Twitter">
+                            <i class="bi bi-twitter"></i>
+                        </a>
+                        <a href="#" class="text-white-50 fs-4" aria-label="YouTube" title="YouTube">
+                            <i class="bi bi-youtube"></i>
+                        </a>
+                        <a href="#" class="text-white-50 fs-4" aria-label="Spotify" title="Spotify">
+                            <i class="bi bi-spotify"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="fw-bold mb-3">Navegação</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <a href="index.html" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-house me-1"></i>Home
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="programacao.html" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-calendar3 me-1"></i>Programação
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="podcasts.html" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-headphones me-1"></i>Podcasts
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="locutores.html" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-people me-1"></i>Locutores
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h6 class="fw-bold mb-3">Ouça em</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <a href="#" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-spotify me-2"></i>Spotify
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-apple me-2"></i>Apple Podcasts
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-google me-2"></i>Google Podcasts
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-rss me-2"></i>Feed RSS
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 mb-4">
+                    <h6 class="fw-bold mb-3">Contato</h6>
+                    <ul class="list-unstyled text-white-50">
+                        <li class="mb-2">
+                            <i class="bi bi-envelope me-2"></i>contato@radiowix.com
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-telephone me-2"></i>(11) 99999-9999
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-geo-alt me-2"></i>São Paulo, SP
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-clock me-2"></i>24h no ar
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <hr class="border-white-50 my-4">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-white-50 mb-0">
+                        &copy; 2025 RadioWix. Todos os direitos reservados.
+                    </p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <small class="text-white-50">
+                        <a href="politica-privacidade.html" class="text-white-50 text-decoration-none me-3">Política de Privacidade</a>
+                        <a href="#" class="text-white-50 text-decoration-none">Termos de Uso</a>
+                    </small>
+                </div>
+            </div>
+            <div class="row mt-2">
+                <div class="col-12 text-center">
+                    <small class="text-white-50" style="opacity: 0.7; font-size: 0.75rem;">
+                        <i class="bi bi-mortarboard me-1"></i>Projeto desenvolvido para fins acadêmicos
+                    </small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Controlador Global de Áudio -->
+    <script src="js/audio-controller.js"></script>
+    
+    <!-- JavaScript para Interações -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animação dos cards ao fazer hover
+            const presenterCards = document.querySelectorAll('.presenter-card');
+            
+            presenterCards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-5px)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                });
+            });
+            
+            // Funcionalidade dos botões
+            const actionButtons = document.querySelectorAll('.presenter-actions .btn');
+            
+            actionButtons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const originalText = this.innerHTML;
+                    const isFollowBtn = this.innerHTML.includes('Seguir');
+                    const isListenBtn = this.innerHTML.includes('Ouvir');
+                    
+                    if (isFollowBtn) {
+                        this.innerHTML = '<i class="bi bi-check me-1"></i>Seguindo';
+                        this.classList.remove('btn-outline-secondary');
+                        this.classList.add('btn-success');
+                        
+                        setTimeout(() => {
+                            this.innerHTML = originalText;
+                            this.classList.remove('btn-success');
+                            this.classList.add('btn-outline-secondary');
+                        }, 2000);
+                    }
+                    
+                    if (isListenBtn) {
+                        this.innerHTML = '<i class="bi bi-pause-fill me-1"></i>Pausar';
+                        
+                        setTimeout(() => {
+                            this.innerHTML = originalText;
+                        }, 3000);
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

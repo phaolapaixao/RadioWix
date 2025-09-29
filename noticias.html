@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notícias - RadioWix</title>
+    <!-- Bootstrap CSS Local -->
+    <link href="node_modules/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons Local -->
+    <link href="node_modules/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- CSS Customizado -->
+    <link href="estilos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <img src="imagens/logo.png" alt="RadioWix" width="40" height="40" class="me-2">
+                RadioWix
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <i class="bi bi-house me-1"></i>Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="podcasts.html">
+                            <i class="bi bi-headphones me-1"></i>Podcasts
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="programacao.html">
+                            <i class="bi bi-calendar3 me-1"></i>Programação
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="noticias.html">
+                            <i class="bi bi-newspaper me-1"></i>Notícias
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contato.html">
+                            <i class="bi bi-envelope me-1"></i>Contato
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="locutores.html">
+                            <i class="bi bi-people me-1"></i>Locutores
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="sobre.html">
+                            <i class="bi bi-people me-1"></i>Sobre
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section mb-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="hero-content">
+                        <i class="bi bi-newspaper hero-icon mb-3"></i>
+                        <h1 class="hero-title mb-3">Notícias RadioWix</h1>
+                        <p class="hero-subtitle mb-4">Fique por dentro das últimas novidades do mundo da música, entretenimento e tecnologia. Notícias frescas e atualizadas diariamente!</p>
+                        <div class="hero-stats row">
+                            <div class="col-md-4">
+                                <div class="stat-card">
+                                    <i class="bi bi-clock-history"></i>
+                                    <h3>24h</h3>
+                                    <p>Atualizações</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="stat-card">
+                                    <i class="bi bi-globe"></i>
+                                    <h3>100+</h3>
+                                    <p>Fontes</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="stat-card">
+                                    <i class="bi bi-people"></i>
+                                    <h3>5K+</h3>
+                                    <p>Leitores</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <!-- Filtros de Categoria -->
+        <div class="news-filters-wrapper mb-5">
+            <div class="row">
+                <div class="col-12">
+                    <h3 class="text-center mb-4">
+                        <i class="bi bi-funnel me-2"></i>Escolha sua Categoria
+                    </h3>
+                    <div class="news-filters d-flex flex-wrap justify-content-center gap-3">
+                        <button class="filter-btn active" data-category="all">
+                            <i class="bi bi-grid-3x3-gap me-2"></i>Todas
+                        </button>
+                        <button class="filter-btn" data-category="musica">
+                            <i class="bi bi-music-note me-2"></i>Música
+                        </button>
+                        <button class="filter-btn" data-category="tecnologia">
+                            <i class="bi bi-cpu me-2"></i>Tecnologia
+                        </button>
+                        <button class="filter-btn" data-category="entretenimento">
+                            <i class="bi bi-film me-2"></i>Entretenimento
+                        </button>
+                        <button class="filter-btn" data-category="radio">
+                            <i class="bi bi-broadcast me-2"></i>Rádio
+                        </button>
+                        <button class="filter-btn" data-category="eventos">
+                            <i class="bi bi-calendar-event me-2"></i>Eventos
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Notícia em Destaque -->
+        <section class="featured-news mb-5">
+            <div class="row">
+                <div class="col-12">
+                    <div class="featured-news-card">
+                        <div class="row g-0">
+                            <div class="col-md-6">
+                                <div class="featured-image">
+                                    <img src="imagens/diversao.jpg" alt="Notícia Destaque" class="img-fluid">
+                                    <div class="featured-overlay">
+                                        <span class="featured-badge">
+                                            <i class="bi bi-star-fill me-1"></i>DESTAQUE
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="featured-content">
+                                    <div class="news-meta mb-3">
+                                        <span class="news-category music">
+                                            <i class="bi bi-music-note me-1"></i>Música
+                                        </span>
+                                        <span class="news-date">
+                                            <i class="bi bi-clock me-1"></i>Há 2 horas
+                                        </span>
+                                    </div>
+                                    <h2 class="featured-title">Festival de Música RadioWix 2025 Anuncia Line-up Completo</h2>
+                                    <p class="featured-excerpt">O maior evento musical do ano já tem sua programação definida. Grandes nomes nacionais e internacionais confirmados para três dias de muito rock, pop e eletrônica.</p>
+                                    <div class="featured-stats mb-3">
+                                        <span class="stat-item">
+                                            <i class="bi bi-eye me-1"></i>2.5K visualizações
+                                        </span>
+                                        <span class="stat-item">
+                                            <i class="bi bi-chat-dots me-1"></i>128 comentários
+                                        </span>
+                                        <span class="stat-item">
+                                            <i class="bi bi-share me-1"></i>45 shares
+                                        </span>
+                                    </div>
+                                    <div class="featured-actions">
+                                        <button class="btn btn-primary btn-lg">
+                                            <i class="bi bi-book-open me-2"></i>Ler Matéria Completa
+                                        </button>
+                                        <button class="btn btn-outline-secondary">
+                                            <i class="bi bi-bookmark me-1"></i>Salvar
+                                        </button>
+                                        <button class="btn btn-outline-secondary">
+                                            <i class="bi bi-share me-1"></i>Compartilhar
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Grade de Notícias -->
+        <section class="news-grid">
+            <div class="row">
+                <div class="col-lg-8">
+                    <h3 class="section-title mb-4">
+                        <i class="bi bi-newspaper me-2"></i>Últimas Notícias
+                    </h3>
+                    
+                    <div class="news-list">
+                        <!-- Notícia 1 -->
+                        <article class="news-card" data-category="tecnologia">
+                            <div class="row g-0">
+                                <div class="col-md-4">
+                                    <div class="news-image">
+                                        <img src="imagens/IA.png" alt="Nova tecnologia" class="img-fluid">
+                                        <div class="news-category-badge tech">
+                                            <i class="bi bi-cpu"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-8">
+                                    <div class="news-content">
+                                        <div class="news-meta">
+                                            <span class="news-category tech">
+                                                <i class="bi bi-cpu me-1"></i>Tecnologia
+                                            </span>
+                                            <span class="news-date">
+                                                <i class="bi bi-clock me-1"></i>Há 4 horas
+                                            </span>
+                                        </div>
+                                        <h4 class="news-title">Inteligência Artificial Revoluciona Produção Musical</h4>
+                                        <p class="news-excerpt">Nova ferramenta de IA permite criar composições musicais em segundos, mudando o panorama da indústria musical.</p>
+                                        <div class="news-stats">
+                                            <span><i class="bi bi-eye me-1"></i>1.2K</span>
+                                            <span><i class="bi bi-chat-dots me-1"></i>23</span>
+                                            <span><i class="bi bi-share me-1"></i>12</span>
+                                        </div>
+                                        <div class="news-actions">
+                                            <button class="btn btn-sm btn-primary">Ler mais</button>
+                                            <button class="btn btn-sm btn-outline-secondary">
+                                                <i class="bi bi-bookmark"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Notícia 2 -->
+                        <article class="news-card" data-category="musica">
+                            <div class="row g-0">
+                                <div class="col-md-4">
+                                    <div class="news-image">
+                                        <img src="imagens/banda.png" alt="Nova banda" class="img-fluid">
+                                        <div class="news-category-badge music">
+                                            <i class="bi bi-music-note"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-8">
+                                    <div class="news-content">
+                                        <div class="news-meta">
+                                            <span class="news-category music">
+                                                <i class="bi bi-music-note me-1"></i>Música
+                                            </span>
+                                            <span class="news-date">
+                                                <i class="bi bi-clock me-1"></i>Há 6 horas
+                                            </span>
+                                        </div>
+                                        <h4 class="news-title">Banda Local Ganha Destaque Nacional</h4>
+                                        <p class="news-excerpt">Grupo musical da nossa região conquista o topo das paradas brasileiras com seu novo single.</p>
+                                        <div class="news-stats">
+                                            <span><i class="bi bi-eye me-1"></i>890</span>
+                                            <span><i class="bi bi-chat-dots me-1"></i>45</span>
+                                            <span><i class="bi bi-share me-1"></i>28</span>
+                                        </div>
+                                        <div class="news-actions">
+                                            <button class="btn btn-sm btn-primary">Ler mais</button>
+                                            <button class="btn btn-sm btn-outline-secondary">
+                                                <i class="bi bi-bookmark"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Notícia 3 -->
+                        <article class="news-card" data-category="radio">
+                            <div class="row g-0">
+                                <div class="col-md-4">
+                                    <div class="news-image">
+                                        <img src="imagens/lancamentoWix.png" alt="Novo programa" class="img-fluid">
+                                        <div class="news-category-badge radio">
+                                            <i class="bi bi-broadcast"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-8">
+                                    <div class="news-content">
+                                        <div class="news-meta">
+                                            <span class="news-category radio">
+                                                <i class="bi bi-broadcast me-1"></i>Rádio
+                                            </span>
+                                            <span class="news-date">
+                                                <i class="bi bi-clock me-1"></i>Há 8 horas
+                                            </span>
+                                        </div>
+                                        <h4 class="news-title">RadioWix Lança Novo Programa Interativo</h4>
+                                        <p class="news-excerpt">Programa "Conectados" permite participação ao vivo dos ouvintes através de chamadas e redes sociais.</p>
+                                        <div class="news-stats">
+                                            <span><i class="bi bi-eye me-1"></i>1.5K</span>
+                                            <span><i class="bi bi-chat-dots me-1"></i>67</span>
+                                            <span><i class="bi bi-share me-1"></i>34</span>
+                                        </div>
+                                        <div class="news-actions">
+                                            <button class="btn btn-sm btn-primary">Ler mais</button>
+                                            <button class="btn btn-sm btn-outline-secondary">
+                                                <i class="bi bi-bookmark"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Notícia 4 -->
+                        <article class="news-card" data-category="entretenimento">
+                            <div class="row g-0">
+                                <div class="col-md-4">
+                                    <div class="news-image">
+                                        <img src="imagens/entrevista.png" alt="Entrevista" class="img-fluid">
+                                        <div class="news-category-badge entertainment">
+                                            <i class="bi bi-film"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-8">
+                                    <div class="news-content">
+                                        <div class="news-meta">
+                                            <span class="news-category entertainment">
+                                                <i class="bi bi-film me-1"></i>Entretenimento
+                                            </span>
+                                            <span class="news-date">
+                                                <i class="bi bi-clock me-1"></i>Há 12 horas
+                                            </span>
+                                        </div>
+                                        <h4 class="news-title">Exclusiva: Entrevista com Artista Internacional</h4>
+                                        <p class="news-excerpt">Cantora revela detalhes do novo álbum e fala sobre seus planos para turnê mundial.</p>
+                                        <div class="news-stats">
+                                            <span><i class="bi bi-eye me-1"></i>3.2K</span>
+                                            <span><i class="bi bi-chat-dots me-1"></i>156</span>
+                                            <span><i class="bi bi-share me-1"></i>89</span>
+                                        </div>
+                                        <div class="news-actions">
+                                            <button class="btn btn-sm btn-primary">Ler mais</button>
+                                            <button class="btn btn-sm btn-outline-secondary">
+                                                <i class="bi bi-bookmark"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Notícia 5 -->
+                        <article class="news-card" data-category="eventos">
+                            <div class="row g-0">
+                                <div class="col-md-4">
+                                    <div class="news-image">
+                                        <img src="imagens/festival.png" alt="Evento" class="img-fluid">
+                                        <div class="news-category-badge events">
+                                            <i class="bi bi-calendar-event"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-8">
+                                    <div class="news-content">
+                                        <div class="news-meta">
+                                            <span class="news-category events">
+                                                <i class="bi bi-calendar-event me-1"></i>Eventos
+                                            </span>
+                                            <span class="news-date">
+                                                <i class="bi bi-clock me-1"></i>Há 1 dia
+                                            </span>
+                                        </div>
+                                        <h4 class="news-title">Festival de Verão 2025 Confirma Datas</h4>
+                                        <p class="news-excerpt">Maior evento musical do verão terá três dias de shows e será transmitido ao vivo pela RadioWix.</p>
+                                        <div class="news-stats">
+                                            <span><i class="bi bi-eye me-1"></i>2.1K</span>
+                                            <span><i class="bi bi-chat-dots me-1"></i>98</span>
+                                            <span><i class="bi bi-share me-1"></i>52</span>
+                                        </div>
+                                        <div class="news-actions">
+                                            <button class="btn btn-sm btn-primary">Ler mais</button>
+                                            <button class="btn btn-sm btn-outline-secondary">
+                                                <i class="bi bi-bookmark"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Paginação -->
+                    <nav aria-label="Navegação das notícias" class="mt-5">
+                        <ul class="pagination justify-content-center">
+                            <li class="page-item disabled">
+                                <a class="page-link" href="#" tabindex="-1">
+                                    <i class="bi bi-chevron-left"></i>
+                                </a>
+                            </li>
+                            <li class="page-item active">
+                                <a class="page-link" href="#">1</a>
+                            </li>
+                            <li class="page-item">
+                                <a class="page-link" href="#">2</a>
+                            </li>
+                            <li class="page-item">
+                                <a class="page-link" href="#">3</a>
+                            </li>
+                            <li class="page-item">
+                                <a class="page-link" href="#">
+                                    <i class="bi bi-chevron-right"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="col-lg-4">
+                    <div class="sidebar">
+                        <!-- Notícias Populares -->
+                        <div class="sidebar-section">
+                            <h4 class="sidebar-title">
+                                <i class="bi bi-fire me-2"></i>Mais Populares
+                            </h4>
+                            <div class="popular-news">
+                                <div class="popular-item">
+                                    <div class="popular-rank">1</div>
+                                    <div class="popular-content">
+                                        <h6>Nova Tecnologia de Streaming Chega ao Brasil</h6>
+                                        <small class="text-muted">
+                                            <i class="bi bi-eye me-1"></i>5.2K visualizações
+                                        </small>
+                                    </div>
+                                </div>
+                                <div class="popular-item">
+                                    <div class="popular-rank">2</div>
+                                    <div class="popular-content">
+                                        <h6>Festival de Música Bate Record de Público</h6>
+                                        <small class="text-muted">
+                                            <i class="bi bi-eye me-1"></i>4.8K visualizações
+                                        </small>
+                                    </div>
+                                </div>
+                                <div class="popular-item">
+                                    <div class="popular-rank">3</div>
+                                    <div class="popular-content">
+                                        <h6>Artista Local Ganha Prêmio Internacional</h6>
+                                        <small class="text-muted">
+                                            <i class="bi bi-eye me-1"></i>4.1K visualizações
+                                        </small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Newsletter -->
+                        <div class="sidebar-section">
+                            <div class="newsletter-sidebar">
+                                <h4 class="newsletter-title">
+                                    <i class="bi bi-envelope-heart me-2"></i>Newsletter
+                                </h4>
+                                <p>Receba as principais notícias diretamente no seu email!</p>
+                                <form class="newsletter-form-sidebar">
+                                    <div class="mb-3">
+                                        <input type="email" class="form-control" placeholder="Seu melhor e-mail">
+                                    </div>
+                                    <button type="submit" class="btn btn-primary w-100">
+                                        <i class="bi bi-send me-1"></i>Inscrever-se
+                                    </button>
+                                </form>
+                                <small class="text-muted">Seus dados estão seguros conosco!</small>
+                            </div>
+                        </div>
+
+                        <!-- Tags Populares -->
+                        <div class="sidebar-section">
+                            <h4 class="sidebar-title">
+                                <i class="bi bi-tags me-2"></i>Tags Populares
+                            </h4>
+                            <div class="popular-tags">
+                                <span class="tag-item">#RadioWix</span>
+                                <span class="tag-item">#Música</span>
+                                <span class="tag-item">#Festival</span>
+                                <span class="tag-item">#Tecnologia</span>
+                                <span class="tag-item">#Streaming</span>
+                                <span class="tag-item">#Podcast</span>
+                                <span class="tag-item">#Shows</span>
+                                <span class="tag-item">#Entrevistas</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white pt-5 pb-3 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="fw-bold mb-3">
+                        <i class="bi bi-broadcast-pin me-2"></i>RadioWix
+                    </h5>
+                    <p class="text-white-50 mb-3">
+                        Sua estação de rádio digital favorita. Música, podcasts e entretenimento de qualidade para todos os momentos.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-white-50 fs-4" aria-label="Facebook" title="Facebook">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                        <a href="#" class="text-white-50 fs-4" aria-label="Instagram" title="Instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                        <a href="#" class="text-white-50 fs-4" aria-label="Twitter" title="Twitter">
+                            <i class="bi bi-twitter"></i>
+                        </a>
+                        <a href="#" class="text-white-50 fs-4" aria-label="YouTube" title="YouTube">
+                            <i class="bi bi-youtube"></i>
+                        </a>
+                        <a href="#" class="text-white-50 fs-4" aria-label="Spotify" title="Spotify">
+                            <i class="bi bi-spotify"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="fw-bold mb-3">Navegação</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <a href="index.html" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-house me-1"></i>Home
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="programacao.html" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-calendar3 me-1"></i>Programação
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="podcasts.html" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-headphones me-1"></i>Podcasts
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="locutores.html" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-people me-1"></i>Locutores
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h6 class="fw-bold mb-3">Ouça em</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <a href="#" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-spotify me-2"></i>Spotify
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-apple me-2"></i>Apple Podcasts
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-google me-2"></i>Google Podcasts
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-rss me-2"></i>Feed RSS
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 mb-4">
+                    <h6 class="fw-bold mb-3">Contato</h6>
+                    <ul class="list-unstyled text-white-50">
+                        <li class="mb-2">
+                            <i class="bi bi-envelope me-2"></i>contato@radiowix.com
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-telephone me-2"></i>(11) 99999-9999
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-geo-alt me-2"></i>São Paulo, SP
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-clock me-2"></i>24h no ar
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <hr class="border-white-50 my-4">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-white-50 mb-0">
+                        &copy; 2025 RadioWix. Todos os direitos reservados.
+                    </p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <small class="text-white-50">
+                        <a href="politica-privacidade.html" class="text-white-50 text-decoration-none me-3">Política de Privacidade</a>
+                        <a href="#" class="text-white-50 text-decoration-none">Termos de Uso</a>
+                    </small>
+                </div>
+            </div>
+            <div class="row mt-2">
+                <div class="col-12 text-center">
+                    <small class="text-white-50" style="opacity: 0.7; font-size: 0.75rem;">
+                        <i class="bi bi-mortarboard me-1"></i>Projeto desenvolvido para fins acadêmicos
+                    </small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Controlador Global de Áudio -->
+    <script src="js/audio-controller.js"></script>
+    
+    <!-- JavaScript para Filtros -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const newsCards = document.querySelectorAll('.news-card');
+
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    // Add active class to clicked button
+                    this.classList.add('active');
+
+                    const category = this.getAttribute('data-category');
+
+                    newsCards.forEach(card => {
+                        if (category === 'all' || card.getAttribute('data-category') === category) {
+                            card.style.display = 'block';
+                            card.style.animation = 'fadeIn 0.5s ease-in';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+
+            // Adicionar animação de fade in
+            const style = document.createElement('style');
+            style.textContent = `
+                @keyframes fadeIn {
+                    from { opacity: 0; transform: translateY(20px); }
+                    to { opacity: 1; transform: translateY(0); }
+                }
+            `;
+            document.head.appendChild(style);
+        });
+    </script>
+</body>
+</html>

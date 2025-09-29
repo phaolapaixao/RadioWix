@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RadioWix - Sua Rádio Online Favorita</title>
+    <meta name="description" content="RadioWix - Música, podcasts, notícias e entretenimento 24h. Sua rádio online com os melhores hits e programação ao vivo.">
+    
+    <!-- Bootstrap CSS from node_modules -->
+    <link href="node_modules/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <img src="imagens/logo.png" alt="RadioWix" width="40" height="40" class="me-2">
+                RadioWix
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">
+                            <i class="bi bi-house me-1"></i>Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="programacao.html">
+                            <i class="bi bi-calendar3 me-1"></i>Programação
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="podcasts.html">
+                            <i class="bi bi-headphones me-1"></i>Podcasts
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html">
+                            <i class="bi bi-newspaper me-1"></i>Notícias
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contato.html">
+                            <i class="bi bi-envelope me-1"></i>Contato
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="locutores.html">
+                            <i class="bi bi-people me-1"></i>Locutores
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="sobre.html">
+                            <i class="bi bi-people me-1"></i>Sobre
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+</nav>
+
+<main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center min-vh-75">
+                <div class="col-lg-6 text-center text-lg-start">
+                    <div class="hero-content">
+                        <span class="badge bg-light text-primary fs-6 px-3 py-2 mb-3">
+                            <i class="bi bi-broadcast me-2"></i>No Ar 24/7
+                        </span>
+                        <h1 class="display-2 fw-bold mb-4 text-white">
+                            Bem-vindo à <span class="text-warning">RadioWix</span>
+                        </h1>
+                        <p class="lead mb-4 text-white-75">
+                            Sua estação de rádio digital com os <strong>melhores hits</strong>, 
+                            <strong>podcasts exclusivos</strong> e <strong>notícias atualizadas</strong>. 
+                            Música de qualidade, 24 horas por dia!
+                        </p>
+                        <div class="d-flex flex-column flex-sm-row gap-3 mb-4">
+                            <a href="#musicas" class="btn btn-warning btn-lg px-4 py-3">
+                                <i class="bi bi-play-circle me-2"></i>Ouvir Agora
+                            </a>
+                            <a href="podcasts.html" class="btn btn-outline-light btn-lg px-4 py-3">
+                                <i class="bi bi-headphones me-2"></i>Nossos Podcasts
+                            </a>
+                        </div>
+                        <div class="hero-stats d-flex flex-wrap gap-4">
+                            <div class="stat-item">
+                                <i class="bi bi-people text-warning fs-4"></i>
+                                <div class="ms-2">
+                                    <div class="fw-bold text-white">50K+</div>
+                                    <small class="text-white-75">Ouvintes</small>
+                                </div>
+                            </div>
+                            <div class="stat-item">
+                                <i class="bi bi-music-note text-warning fs-4"></i>
+                                <div class="ms-2">
+                                    <div class="fw-bold text-white">1000+</div>
+                                    <small class="text-white-75">Músicas</small>
+                                </div>
+                            </div>
+                            <div class="stat-item">
+                                <i class="bi bi-mic text-warning fs-4"></i>
+                                <div class="ms-2">
+                                    <div class="fw-bold text-white">24/7</div>
+                                    <small class="text-white-75">No Ar</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <div class="hero-image position-relative">
+                        <!-- Imagem principal -->
+                        <div class="hero-main-image mb-4">
+                            <img src="imagens/diversao.jpg" alt="RadioWix - Diversão e Música" class="img-fluid rounded-4 shadow-lg" style="max-height: 300px; width: 100%; object-fit: cover;">
+                            <div class="position-absolute top-0 start-0 w-100 h-100 bg-primary bg-opacity-25 rounded-4 d-flex align-items-center justify-content-center">
+                                <div class="text-center text-white">
+                                    <i class="bi bi-play-circle display-1 mb-2" style="cursor: pointer; opacity: 0.9;"></i>
+                                    <p class="fw-bold">Experimente nossa programação!</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="floating-card bg-white rounded-4 shadow-lg p-4 mb-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="bg-danger rounded-circle p-2 me-3">
+                                    <i class="bi bi-broadcast text-white"></i>
+                                </div>
+                                <div>
+                                    <h6 class="mb-0 fw-bold">Tocando Agora</h6>
+                                    <small class="text-muted">Arctic Monkeys - Snap Out of It</small>
+                                </div>
+                                <div class="ms-auto">
+                                    <span class="badge bg-success">AO VIVO</span>
+                                </div>
+                            </div>
+                            <div class="progress mb-2" style="height: 6px;">
+                                <div class="progress-bar bg-primary" style="width: 65%"></div>
+                            </div>
+                            <div class="d-flex justify-content-between small text-muted">
+                                <span>2:15</span>
+                                <span>3:28</span>
+                            </div>
+                        </div>
+                        <div class="floating-elements">
+                            <i class="bi bi-music-note-beamed text-warning position-absolute" style="top: 20%; right: 10%; font-size: 2rem; animation: float 3s ease-in-out infinite;"></i>
+                            <i class="bi bi-headphones text-info position-absolute" style="bottom: 30%; left: 10%; font-size: 2.5rem; animation: float 4s ease-in-out infinite reverse;"></i>
+                            <i class="bi bi-disc text-success position-absolute" style="top: 10%; left: 20%; font-size: 2rem; animation: spin 10s linear infinite;"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>                 
+
+    <!-- Seção de Músicas -->
+    <section id="musicas" class="py-5 bg-light">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <span class="badge bg-primary fs-6 px-3 py-2 mb-3">
+                        <i class="bi bi-music-note me-2"></i>Hits do Momento
+                    </span>
+                    <h2 class="display-5 fw-bold text-dark mb-3">
+                        Ouça Nossos <span class="text-primary">Destaques</span>
+                    </h2>
+                    <p class="lead text-muted mb-4">
+                        Os maiores sucessos selecionados especialmente para você
+                    </p>
+                    <hr class="w-25 mx-auto border-primary border-3 opacity-75">
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-8 mb-4">
+
+                    <div class="row row-cols-1 row-cols-md-2 g-4">
+                        <div class="col">
+                            <div class="card shadow-sm border-0 h-100 music-card">
+                                <div class="position-relative">
+                                    <img src="https://cdn01.justjaredjr.com/wp-content/uploads/headlines/2020/03/drew-seeley-working-with-selena-gomez-another-cinderella-story.jpg" class="card-img-top" alt="Capa new classic" style="height: 200px; object-fit: cover;">
+                                    <div class="position-absolute top-0 end-0 m-2">
+                                        <span class="badge bg-success">
+                                            <i class="bi bi-heart"></i> 4.8K
+                                        </span>
+                                    </div>
+                                    <div class="play-overlay">
+                                        <button class="btn btn-primary btn-lg rounded-circle">
+                                            <i class="bi bi-play-fill"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="card-body d-flex flex-column">
+                                    <div class="mb-2">
+                                        <span class="badge bg-secondary bg-opacity-10 text-secondary">
+                                            <i class="bi bi-disc me-1"></i>Pop
+                                        </span>
+                                    </div>
+                                    <h5 class="card-title fw-bold mb-1">New Classic</h5>
+                                    <p class="card-text text-muted mb-3">Selena Gomes e Drew Seeley</p>
+                                    
+                                    <div class="mt-auto">
+                                        <audio controls class="w-100 mb-3" aria-label="Tocar New Classic">
+                                            <source src="audios/new-classic.mp3" type="audio/mpeg">
+                                            Seu navegador não suporta o elemento de áudio.
+                                        </audio>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <small class="text-muted">
+                                                <i class="bi bi-clock me-1"></i>4:28
+                                            </small>
+                                            <div class="d-flex gap-2">
+                                                <button class="btn btn-sm btn-outline-primary" title="Curtir">
+                                                    <i class="bi bi-heart"></i>
+                                                </button>
+                                                <button class="btn btn-sm btn-outline-primary" title="Compartilhar">
+                                                    <i class="bi bi-share"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="card shadow-sm border-0 h-100 music-card">
+                                <div class="position-relative">
+                                    <img src="https://consequence.net/wp-content/uploads/2019/06/taylor-swift-LOVER.jpg?quality=80" class="card-img-top" alt="black space" style="height: 200px; object-fit: cover;">
+                                    <div class="position-absolute top-0 end-0 m-2">
+                                        <span class="badge bg-danger">
+                                            <i class="bi bi-heart"></i> 7.2K
+                                        </span>
+                                    </div>
+                                    <div class="play-overlay">
+                                        <button class="btn btn-primary btn-lg rounded-circle">
+                                            <i class="bi bi-play-fill"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="card-body d-flex flex-column">
+                                    <div class="mb-2">
+                                        <span class="badge bg-danger bg-opacity-10 text-danger">
+                                            <i class="bi bi-heart-fill me-1"></i>Romântica
+                                        </span>
+                                    </div>
+                                    <h5 class="card-title fw-bold mb-1">Blank Space</h5>
+                                    <p class="card-text text-muted mb-3">Taylor Swift</p>
+                                    
+                                    <div class="mt-auto">
+                                        <audio controls class="w-100 mb-3" aria-label="Tocar Blank Space">
+                                            <source src="audios/taylor.mp3" type="audio/mpeg">
+                                            Seu navegador não suporta o elemento de áudio.
+                                        </audio>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <small class="text-muted">
+                                                <i class="bi bi-clock me-1"></i>4:32
+                                            </small>
+                                            <div class="d-flex gap-2">
+                                                <button class="btn btn-sm btn-outline-primary" title="Curtir">
+                                                    <i class="bi bi-heart"></i>
+                                                </button>
+                                                <button class="btn btn-sm btn-outline-primary" title="Compartilhar">
+                                                    <i class="bi bi-share"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="card shadow-sm border-0 h-100 music-card">
+                                <div class="position-relative">
+                                    <img src="https://upload.wikimedia.org/wikipedia/pt/3/39/The_Weeknd_-_Starboy.png" class="card-img-top" alt="Capa de One of The Girls" style="height: 200px; object-fit: cover;">
+                                    <div class="position-absolute top-0 end-0 m-2">
+                                        <span class="badge bg-warning text-dark">
+                                            <i class="bi bi-star-fill"></i> TOP
+                                        </span>
+                                    </div>
+                                    <div class="play-overlay">
+                                        <button class="btn btn-primary btn-lg rounded-circle">
+                                            <i class="bi bi-play-fill"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="card-body d-flex flex-column">
+                                    <div class="mb-2">
+                                        <span class="badge bg-dark bg-opacity-10 text-dark">
+                                            <i class="bi bi-lightning-fill me-1"></i>Eletrônica
+                                        </span>
+                                    </div>
+                                    <h5 class="card-title fw-bold mb-1">One of The Girls</h5>
+                                    <p class="card-text text-muted mb-3">The Weeknd</p>
+                                    
+                                    <div class="mt-auto">
+                                        <audio controls class="w-100 mb-3" aria-label="Tocar One of The Girls">
+                                            <source src="audios/thewe.mp3" type="audio/mpeg">
+                                            Seu navegador não suporta o elemento de áudio.
+                                        </audio>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <small class="text-muted">
+                                                <i class="bi bi-clock me-1"></i>4:04
+                                            </small>
+                                            <div class="d-flex gap-2">
+                                                <button class="btn btn-sm btn-outline-primary" title="Curtir">
+                                                    <i class="bi bi-heart"></i>
+                                                </button>
+                                                <button class="btn btn-sm btn-outline-primary" title="Compartilhar">
+                                                    <i class="bi bi-share"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="card shadow-sm border-0 h-100 music-card">
+                                <div class="position-relative">
+                                    <img src="https://i1.sndcdn.com/artworks-hAiTfsOSiHL4nIM1-LHNs3Q-t500x500.jpg" class="card-img-top" alt="Capa de Arctic Monkeys" style="height: 200px; object-fit: cover;">
+                                    <div class="position-absolute top-0 end-0 m-2">
+                                        <span class="badge bg-info">
+                                            <i class="bi bi-heart"></i> 3.1K
+                                        </span>
+                                    </div>
+                                    <div class="play-overlay">
+                                        <button class="btn btn-primary btn-lg rounded-circle">
+                                            <i class="bi bi-play-fill"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="card-body d-flex flex-column">
+                                    <div class="mb-2">
+                                        <span class="badge bg-info bg-opacity-10 text-info">
+                                            <i class="bi bi-vinyl-fill me-1"></i>Rock
+                                        </span>
+                                    </div>
+                                    <h5 class="card-title fw-bold mb-1">Wanna be Yours</h5>
+                                    <p class="card-text text-muted mb-3">Arctic Monkeys</p>
+                                    
+                                    <div class="mt-auto">
+                                        <audio controls class="w-100 mb-3" aria-label="Tocar Wanna be Yours">
+                                            <source src="audios/wanna_be_yours.mp3" type="audio/mpeg">
+                                            Seu navegador não suporta o elemento de áudio.
+                                        </audio>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <small class="text-muted">
+                                                <i class="bi bi-clock me-1"></i>3:27
+                                            </small>
+                                            <div class="d-flex gap-2">
+                                                <button class="btn btn-sm btn-outline-primary" title="Curtir">
+                                                    <i class="bi bi-heart"></i>
+                                                </button>
+                                                <button class="btn btn-sm btn-outline-primary" title="Compartilhar">
+                                                    <i class="bi bi-share"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="card shadow-sm border-0 h-100 music-card">
+                                <div class="position-relative">
+                                    <img src="https://i.ytimg.com/vi/Oextk-If8HQ/sddefault.jpg" class="card-img-top" alt="Capa de Only we know" style="height: 200px; object-fit: cover;">
+                                    <div class="position-absolute top-0 end-0 m-2">
+                                        <span class="badge bg-success">
+                                            <i class="bi bi-fire"></i> POPULAR
+                                        </span>
+                                    </div>
+                                    <div class="play-overlay">
+                                        <button class="btn btn-primary btn-lg rounded-circle">
+                                            <i class="bi bi-play-fill"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="card-body d-flex flex-column">
+                                    <div class="mb-2">
+                                        <span class="badge bg-success bg-opacity-10 text-success">
+                                            <i class="bi bi-gem me-1"></i>
+                                        </span>
+                                    </div>
+                                    <h5 class="card-title fw-bold mb-1"> Somewhere Only We Know</h5>
+                                    <p class="card-text text-muted mb-3">Keane</p>
+                                    
+                                    <div class="mt-auto">
+                                        <audio controls class="w-100 mb-3" aria-label="Tocar Somewhere Only We Know">
+                                            <source src="audios/only-we-know.mp3" type="audio/mpeg">
+                                            Seu navegador não suporta o elemento de áudio.
+                                        </audio>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <small class="text-muted">
+                                                <i class="bi bi-clock me-1"></i>2:58
+                                            </small>
+                                            <div class="d-flex gap-2">
+                                                <button class="btn btn-sm btn-outline-primary" title="Curtir">
+                                                    <i class="bi bi-heart"></i>
+                                                </button>
+                                                <button class="btn btn-sm btn-outline-primary" title="Compartilhar">
+                                                    <i class="bi bi-share"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="card shadow-sm border-0 h-100 music-card">
+                                <div class="position-relative">
+                                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkg1aasAQXcqVEF40dFaVkRr9dcCZkp4fiwQ&s" class="card-img-top" alt="Capa de the hils" style="height: 200px; object-fit: cover;">
+                                    <div class="position-absolute top-0 end-0 m-2">
+                                        <span class="badge bg-primary">
+                                            <i class="bi bi-heart"></i> 5.5K
+                                        </span>
+                                    </div>
+                                    <div class="play-overlay">
+                                        <button class="btn btn-primary btn-lg rounded-circle">
+                                            <i class="bi bi-play-fill"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="card-body d-flex flex-column">
+                                    <div class="mb-2">
+                                        <span class="badge bg-warning bg-opacity-10 text-warning">
+                                            <i class="bi bi-music-note-beamed me-1"></i>Dance
+                                        </span>
+                                    </div>
+                                    <h5 class="card-title fw-bold mb-1">The Hills</h5>
+                                    <p class="card-text text-muted mb-3">The Weeknd</p>
+
+                                    <div class="mt-auto">
+                                        <audio controls class="w-100 mb-3" aria-label="Tocar The Hills">
+                                            <source src="audios/the-hils.mp3" type="audio/mpeg">
+                                            Seu navegador não suporta o elemento de áudio.
+                                        </audio>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <small class="text-muted">
+                                                <i class="bi bi-clock me-1"></i>3:15
+                                            </small>
+                                            <div class="d-flex gap-2">
+                                                <button class="btn btn-sm btn-outline-primary" title="Curtir">
+                                                    <i class="bi bi-heart"></i>
+                                                </button>
+                                                <button class="btn btn-sm btn-outline-primary" title="Compartilhar">
+                                                    <i class="bi bi-share"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="text-center mt-4">
+                        <button class="btn btn-outline-primary btn-lg">
+                            <i class="bi bi-arrow-down-circle me-2"></i>Ver Mais Músicas
+                        </button>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <!-- Player Ao Vivo -->
+                    <div class="card border-0 shadow-lg mb-4 live-player">
+                        <div class="card-header bg-gradient bg-danger text-white border-0">
+                            <div class="d-flex align-items-center">
+                                <div class="live-indicator me-3">
+                                    <span class="badge bg-light text-danger px-3 py-2">
+                                        <i class="bi bi-broadcast"></i> AO VIVO
+                                    </span>
+                                </div>
+                                <div>
+                                    <h6 class="mb-0 fw-bold">RadioWix FM</h6>
+                                    <small class="opacity-75">No ar 24/7</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="text-center mb-3">
+                                <h6 class="fw-bold mb-1">Tocando Agora</h6>
+                                <p class="mb-0 text-muted">Arctic Monkeys - Snap Out of It</p>
+                                <div class="progress mt-2" style="height: 4px;">
+                                    <div class="progress-bar bg-danger" style="width: 70%; animation: pulse 2s infinite;"></div>
+                                </div>
+                            </div>
+                            
+                            <audio controls class="w-100 mb-3" aria-label="Rádio Ao Vivo">
+                                <source src="audios/ao-vivo.mp3" type="audio/mpeg">
+                                Seu navegador não suporta o player de streaming.
+                            </audio>
+                            
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="d-flex align-items-center">
+                                    <i class="bi bi-people text-primary me-2"></i>
+                                    <small class="text-muted">1.2K ouvindo agora</small>
+                                </div>
+                                <div class="d-flex gap-2">
+                                    <button class="btn btn-sm btn-outline-primary" title="Favoritar">
+                                        <i class="bi bi-heart"></i>
+                                    </button>
+                                    <button class="btn btn-sm btn-outline-primary" title="Compartilhar">
+                                        <i class="bi bi-share"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Sobre a Rádio -->
+                    <div class="card border-0 shadow-sm mb-4">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold text-primary mb-3">
+                                <i class="bi bi-info-circle me-2"></i>Sobre a RadioWix
+                            </h5>
+                            <p class="card-text mb-3">
+                                Somos uma <strong class="text-primary">rádio digital</strong> moderna, conectando 
+                                pessoas através da música e entretenimento de qualidade.
+                            </p>
+                            
+                            <div class="row g-3 mb-3">
+                                <div class="col-6">
+                                    <div class="d-flex align-items-center">
+                                        <i class="bi bi-broadcast text-primary me-2"></i>
+                                        <div>
+                                            <div class="fw-bold small">24/7</div>
+                                            <div class="text-muted small">No Ar</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="d-flex align-items-center">
+                                        <i class="bi bi-headphones text-success me-2"></i>
+                                        <div>
+                                            <div class="fw-bold small">50+</div>
+                                            <div class="text-muted small">Podcasts</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="d-flex align-items-center">
+                                        <i class="bi bi-music-note text-warning me-2"></i>
+                                        <div>
+                                            <div class="fw-bold small">1000+</div>
+                                            <div class="text-muted small">Músicas</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="d-flex align-items-center">
+                                        <i class="bi bi-people text-info me-2"></i>
+                                        <div>
+                                            <div class="fw-bold small">50K+</div>
+                                            <div class="text-muted small">Ouvintes</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="d-grid">
+                                <a href="locutores.html" class="btn btn-outline-primary">
+                                    <i class="bi bi-people me-2"></i>Conheça Nossa Equipe
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Newsletter -->
+                    <div class="card border-0 shadow-sm bg-primary bg-opacity-10">
+                        <div class="card-body text-center">
+                            <i class="bi bi-envelope-heart text-primary fs-2 mb-3"></i>
+                            <h6 class="fw-bold text-primary mb-2">Fique por Dentro!</h6>
+                            <p class="small text-muted mb-3">
+                                Receba nossas novidades, lançamentos e programação especial.
+                            </p>
+                            <div class="input-group input-group-sm mb-2">
+                                <input type="email" class="form-control" placeholder="Seu e-mail">
+                                <button class="btn btn-primary" type="button">
+                                    <i class="bi bi-send"></i>
+                                </button>
+                            </div>
+                            <small class="text-muted">
+                                <i class="bi bi-shield-check me-1"></i>Dados protegidos
+                            </small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Seção da Equipe -->
+    <section class="py-5 bg-primary bg-opacity-10">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <span class="badge bg-primary fs-6 px-3 py-2 mb-3">
+                        <i class="bi bi-people me-2"></i>Nossa Equipe
+                    </span>
+                    <h2 class="display-6 fw-bold text-dark mb-3">
+                        Conheça Nossos <span class="text-primary">Locutores</span>
+                    </h2>
+                    <p class="lead text-muted mb-4">
+                        Profissionais apaixonados por música e comunicação
+                    </p>
+                </div>
+            </div>
+            
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card border-0 shadow-sm h-100 text-center team-card">
+                        <div class="card-body p-4">
+                            <div class="position-relative d-inline-block mb-3">
+                                <img src="imagens/ana.png" alt="Ana Silva" class="rounded-circle shadow" width="120" height="120" style="object-fit: cover;">
+                                <span class="position-absolute bottom-0 end-0 bg-success rounded-circle p-2">
+                                    <i class="bi bi-mic text-white"></i>
+                                </span>
+                            </div>
+                            <h5 class="fw-bold text-primary mb-1">Ana Silva</h5>
+                            <p class="text-muted mb-2">Locutora Principal</p>
+                            <p class="small text-muted mb-3">
+                                Especialista em hits atuais e música pop. No ar das 6h às 12h.
+                            </p>
+                            <div class="d-flex justify-content-center gap-2">
+                                <a href="#" class="btn btn-sm btn-outline-primary rounded-pill">
+                                    <i class="bi bi-instagram"></i>
+                                </a>
+                                <a href="#" class="btn btn-sm btn-outline-primary rounded-pill">
+                                    <i class="bi bi-twitter"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card border-0 shadow-sm h-100 text-center team-card">
+                        <div class="card-body p-4">
+                            <div class="position-relative d-inline-block mb-3">
+                                <img src="imagens/joao.png" alt="João Santos" class="rounded-circle shadow" width="120" height="120" style="object-fit: cover;">
+                                <span class="position-absolute bottom-0 end-0 bg-warning rounded-circle p-2">
+                                    <i class="bi bi-headphones text-dark"></i>
+                                </span>
+                            </div>
+                            <h5 class="fw-bold text-primary mb-1">João Santos</h5>
+                            <p class="text-muted mb-2">Locutor de Rock</p>
+                            <p class="small text-muted mb-3">
+                                Especialista em rock clássico e alternativo. No ar das 12h às 18h.
+                            </p>
+                            <div class="d-flex justify-content-center gap-2">
+                                <a href="#" class="btn btn-sm btn-outline-primary rounded-pill">
+                                    <i class="bi bi-instagram"></i>
+                                </a>
+                                <a href="#" class="btn btn-sm btn-outline-primary rounded-pill">
+                                    <i class="bi bi-twitter"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-4">
+                    <div class="card border-0 shadow-sm h-100 text-center team-card">
+                        <div class="card-body p-4">
+                            <div class="position-relative d-inline-block mb-3">
+                                <img src="imagens/maria.png" alt="Maria Costa" class="rounded-circle shadow" width="120" height="120" style="object-fit: cover;">
+                                <span class="position-absolute bottom-0 end-0 bg-info rounded-circle p-2">
+                                    <i class="bi bi-music-note text-white"></i>
+                                </span>
+                            </div>
+                            <h5 class="fw-bold text-primary mb-1">Maria Costa</h5>
+                            <p class="text-muted mb-2">Locutora Noturna</p>
+                            <p class="small text-muted mb-3">
+                                Música eletrônica e chill. Programa noturno das 18h às 24h.
+                            </p>
+                            <div class="d-flex justify-content-center gap-2">
+                                <a href="#" class="btn btn-sm btn-outline-primary rounded-pill">
+                                    <i class="bi bi-instagram"></i>
+                                </a>
+                                <a href="#" class="btn btn-sm btn-outline-primary rounded-pill">
+                                    <i class="bi bi-twitter"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="locutores.html" class="btn btn-primary btn-lg">
+                    <i class="bi bi-people me-2"></i>Ver Toda a Equipe
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Seção de Recursos -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="display-6 fw-bold text-dark mb-3">
+                        Por que Escolher a <span class="text-primary">RadioWix?</span>
+                    </h2>
+                    <p class="lead text-muted">
+                        Experiência completa de entretenimento digital
+                    </p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100 text-center feature-card">
+                        <div class="card-body p-4">
+                            <div class="feature-icon mb-3">
+                                <i class="bi bi-broadcast text-primary"></i>
+                            </div>
+                            <h5 class="fw-bold mb-3">Streaming 24/7</h5>
+                            <p class="text-muted small">
+                                Música ininterrupta, programação ao vivo e entretenimento sem parar.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100 text-center feature-card">
+                        <div class="card-body p-4">
+                            <div class="feature-icon mb-3">
+                                <i class="bi bi-headphones text-success"></i>
+                            </div>
+                            <h5 class="fw-bold mb-3">Podcasts Exclusivos</h5>
+                            <p class="text-muted small">
+                                Conteúdo original sobre tecnologia, ciência, cultura e muito mais.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100 text-center feature-card">
+                        <div class="card-body p-4">
+                            <div class="feature-icon mb-3">
+                                <i class="bi bi-music-note text-warning"></i>
+                            </div>
+                            <h5 class="fw-bold mb-3">Hits Atualizados</h5>
+                            <p class="text-muted small">
+                                As músicas mais tocadas, lançamentos e clássicos atemporais.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6 col-lg-3">
+                    <div class="card border-0 shadow-sm h-100 text-center feature-card">
+                        <div class="card-body p-4">
+                            <div class="feature-icon mb-3">
+                                <i class="bi bi-people text-info"></i>
+                            </div>
+                            <h5 class="fw-bold mb-3">Comunidade Ativa</h5>
+                            <p class="text-muted small">
+                                Participe, interaja e faça parte da nossa família de ouvintes.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+    
+    <!-- Footer -->
+    <footer class="bg-primary text-white pt-5 pb-3 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="fw-bold mb-3">
+                        <i class="bi bi-broadcast-pin me-2"></i>RadioWix
+                    </h5>
+                    <p class="text-white-50 mb-3">
+                        Sua estação de rádio digital favorita. Música, podcasts e entretenimento de qualidade para todos os momentos.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-white-50 fs-4" aria-label="Facebook" title="Facebook">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                        <a href="#" class="text-white-50 fs-4" aria-label="Instagram" title="Instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                        <a href="#" class="text-white-50 fs-4" aria-label="Twitter" title="Twitter">
+                            <i class="bi bi-twitter"></i>
+                        </a>
+                        <a href="#" class="text-white-50 fs-4" aria-label="YouTube" title="YouTube">
+                            <i class="bi bi-youtube"></i>
+                        </a>
+                        <a href="#" class="text-white-50 fs-4" aria-label="Spotify" title="Spotify">
+                            <i class="bi bi-spotify"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="fw-bold mb-3">Navegação</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <a href="index.html" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-house me-1"></i>Home
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="programacao.html" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-calendar3 me-1"></i>Programação
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="podcasts.html" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-headphones me-1"></i>Podcasts
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="locutores.html" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-people me-1"></i>Locutores
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h6 class="fw-bold mb-3">Ouça em</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <a href="#" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-spotify me-2"></i>Spotify
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-apple me-2"></i>Apple Podcasts
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-google me-2"></i>Google Podcasts
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-rss me-2"></i>Feed RSS
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 mb-4">
+                    <h6 class="fw-bold mb-3">Contato</h6>
+                    <ul class="list-unstyled text-white-50">
+                        <li class="mb-2">
+                            <i class="bi bi-envelope me-2"></i>contato@radiowix.com
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-telephone me-2"></i>(11) 99999-9999
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-geo-alt me-2"></i>São Paulo, SP
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-clock me-2"></i>24h no ar
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <hr class="border-white-50 my-4">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-white-50 mb-0">
+                        &copy; 2025 RadioWix. Todos os direitos reservados.
+                    </p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <small class="text-white-50">
+                        <a href="politica-privacidade.html" class="text-white-50 text-decoration-none me-3">Política de Privacidade</a>
+                        <a href="#" class="text-white-50 text-decoration-none">Termos de Uso</a>
+                    </small>
+                </div>
+            </div>
+            <div class="row mt-2">
+                <div class="col-12 text-center">
+                    <small class="text-white-50" style="opacity: 0.7; font-size: 0.75rem;">
+                        <i class="bi bi-mortarboard me-1"></i>Projeto desenvolvido para fins acadêmicos
+                    </small>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Bootstrap JS from node_modules -->
+        <!-- Bootstrap JS -->
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Controlador Global de Áudio -->
+    <script src="js/audio-controller.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script>
+        // Animações e interações
+
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            // Hover effect nos cards de música
+            const musicCards = document.querySelectorAll('.music-card');
+            musicCards.forEach(card => {
+                const playOverlay = card.querySelector('.play-overlay');
+                const playButton = playOverlay.querySelector('.btn');
+                
+                card.addEventListener('mouseenter', function() {
+                    playOverlay.style.opacity = '1';
+                    this.style.transform = 'translateY(-8px)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    playOverlay.style.opacity = '0';
+                    this.style.transform = 'translateY(0)';
+                });
+                
+                // Controle já é feito pelo audio-controller.js
+                // Os listeners são automaticamente configurados
+            });
+            
+
+            
+            // Animação de contador nas estatísticas
+            const stats = document.querySelectorAll('.hero-stats .fw-bold');
+            stats.forEach(stat => {
+                const finalValue = stat.textContent;
+                const numericValue = parseInt(finalValue.replace(/[^0-9]/g, ''));
+                let currentValue = 0;
+                const increment = numericValue / 50;
+                
+                const counter = setInterval(() => {
+                    currentValue += increment;
+                    if (currentValue >= numericValue) {
+                        stat.textContent = finalValue;
+                        clearInterval(counter);
+                    } else {
+                        if (finalValue.includes('K')) {
+                            stat.textContent = Math.floor(currentValue) + 'K+';
+                        } else {
+                            stat.textContent = Math.floor(currentValue);
+                        }
+                    }
+                }, 50);
+            });
+            
+            // Smooth scroll para links internos
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+            
+            // Atualizar progress bar do player ao vivo
+            const liveProgressBar = document.querySelector('.live-player .progress-bar');
+            if (liveProgressBar) {
+                setInterval(() => {
+                    const currentWidth = parseInt(liveProgressBar.style.width);
+                    const newWidth = (currentWidth + 1) % 100;
+                    liveProgressBar.style.width = newWidth + '%';
+                }, 1000);
+            }
+        });
+    </script>
+</body>
+</html>

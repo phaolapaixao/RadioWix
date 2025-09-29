@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - RadioWix</title>
+    <!-- Bootstrap CSS Local -->
+    <link href="node_modules/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons Local -->
+    <link href="node_modules/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- CSS Customizado -->
+    <link href="estilos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <img src="imagens/logo.png" alt="RadioWix" width="40" height="40" class="me-2">
+                RadioWix
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <i class="bi bi-house me-1"></i>Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="podcasts.html">
+                            <i class="bi bi-headphones me-1"></i>Podcasts
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="programacao.html">
+                            <i class="bi bi-calendar3 me-1"></i>Programação
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html">
+                            <i class="bi bi-newspaper me-1"></i>Notícias
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contato.html">
+                            <i class="bi bi-envelope me-1"></i>Contato
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="locutores.html">
+                            <i class="bi bi-people me-1"></i>Locutores
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="sobre.html">
+                            <i class="bi bi-people me-1"></i>Sobre
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section mb-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="hero-content">
+                        <i class="bi bi-headset hero-icon mb-3"></i>
+                        <h1 class="hero-title mb-3">Entre em Contato</h1>
+                        <p class="hero-subtitle mb-4">Sua opinião é muito importante para nós! Entre em contato através dos nossos canais ou envie uma mensagem diretamente.</p>
+                        <div class="hero-stats row">
+                            <div class="col-md-4">
+                                <div class="stat-card">
+                                    <i class="bi bi-clock"></i>
+                                    <h3>24h</h3>
+                                    <p>Resposta</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="stat-card">
+                                    <i class="bi bi-chat-dots"></i>
+                                    <h3>1000+</h3>
+                                    <p>Mensagens</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="stat-card">
+                                    <i class="bi bi-people"></i>
+                                    <h3>5+</h3>
+                                    <p>Canais</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="row">
+            <!-- Formulário de Contato -->
+            <div class="col-lg-8">
+                <div class="contact-form-section">
+                    <div class="section-header mb-4">
+                        <h2 class="section-title">
+                            <i class="bi bi-envelope-paper me-2"></i>Envie sua Mensagem
+                        </h2>
+                        <p class="section-subtitle">Preencha o formulário abaixo e entraremos em contato o mais rápido possível.</p>
+                    </div>
+
+                    <form class="contact-form">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="nome" class="form-label">
+                                    <i class="bi bi-person me-1"></i>Nome Completo
+                                </label>
+                                <input type="text" class="form-control" id="nome" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="email" class="form-label">
+                                    <i class="bi bi-envelope me-1"></i>E-mail
+                                </label>
+                                <input type="email" class="form-control" id="email" required>
+                            </div>
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="telefone" class="form-label">
+                                    <i class="bi bi-telephone me-1"></i>Telefone
+                                </label>
+                                <input type="tel" class="form-control" id="telefone">
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="assunto" class="form-label">
+                                    <i class="bi bi-tag me-1"></i>Assunto
+                                </label>
+                                <select class="form-select" id="assunto" required>
+                                    <option value="">Selecione um assunto</option>
+                                    <option value="sugestao">Sugestão de Música</option>
+                                    <option value="programa">Participar de Programa</option>
+                                    <option value="publicidade">Publicidade</option>
+                                    <option value="reclamacao">Reclamação</option>
+                                    <option value="elogio">Elogio</option>
+                                    <option value="outros">Outros</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="mensagem" class="form-label">
+                                <i class="bi bi-chat-text me-1"></i>Mensagem
+                            </label>
+                            <textarea class="form-control" id="mensagem" rows="5" placeholder="Digite sua mensagem aqui..." required></textarea>
+                        </div>
+
+                        <div class="mb-4">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="newsletter">
+                                <label class="form-check-label" for="newsletter">
+                                    Quero receber novidades e promoções da RadioWix por e-mail
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-primary btn-lg contact-submit-btn">
+                                <i class="bi bi-send me-2"></i>Enviar Mensagem
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Informações de Contato -->
+            <div class="col-lg-4">
+                <div class="contact-info-sidebar">
+                    <!-- Informações Principais -->
+                    <div class="contact-info-card">
+                        <h3 class="contact-info-title">
+                            <i class="bi bi-geo-alt me-2"></i>Nossa Sede
+                        </h3>
+                        <div class="contact-info-content">
+                            <div class="contact-item">
+                                <i class="bi bi-building"></i>
+                                <div class="contact-details">
+                                    <strong>RadioWix</strong>
+                                    <p>Rua das Ondas, 123<br>Centro - São Paulo, SP<br>CEP: 01234-567</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contatos Diretos -->
+                    <div class="contact-info-card">
+                        <h3 class="contact-info-title">
+                            <i class="bi bi-telephone me-2"></i>Contatos Diretos
+                        </h3>
+                        <div class="contact-info-content">
+                            <div class="contact-item">
+                                <i class="bi bi-phone"></i>
+                                <div class="contact-details">
+                                    <strong>Telefone</strong>
+                                    <p>(11) 1234-5678</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="bi bi-whatsapp"></i>
+                                <div class="contact-details">
+                                    <strong>WhatsApp</strong>
+                                    <p>(11) 98765-4321</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <i class="bi bi-envelope"></i>
+                                <div class="contact-details">
+                                    <strong>E-mail</strong>
+                                    <p>contato@radiowix.com.br</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Redes Sociais -->
+                    <div class="contact-info-card">
+                        <h3 class="contact-info-title">
+                            <i class="bi bi-share me-2"></i>Redes Sociais
+                        </h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link facebook">
+                                <i class="bi bi-facebook"></i>
+                                <span>Facebook</span>
+                            </a>
+                            <a href="#" class="social-link instagram">
+                                <i class="bi bi-instagram"></i>
+                                <span>Instagram</span>
+                            </a>
+                            <a href="#" class="social-link twitter">
+                                <i class="bi bi-twitter"></i>
+                                <span>Twitter</span>
+                            </a>
+                            <a href="#" class="social-link youtube">
+                                <i class="bi bi-youtube"></i>
+                                <span>YouTube</span>
+                            </a>
+                            <a href="#" class="social-link spotify">
+                                <i class="bi bi-spotify"></i>
+                                <span>Spotify</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Horário de Funcionamento -->
+                    <div class="contact-info-card">
+                        <h3 class="contact-info-title">
+                            <i class="bi bi-clock me-2"></i>Horário de Atendimento
+                        </h3>
+                        <div class="contact-info-content">
+                            <div class="schedule-item">
+                                <span class="day">Segunda à Sexta</span>
+                                <span class="time">08:00 - 18:00</span>
+                            </div>
+                            <div class="schedule-item">
+                                <span class="day">Sábado</span>
+                                <span class="time">09:00 - 14:00</span>
+                            </div>
+                            <div class="schedule-item">
+                                <span class="day">Domingo</span>
+                                <span class="time">Fechado</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Seção de FAQ -->
+        <section class="faq-section mt-5">
+            <div class="row">
+                <div class="col-12">
+                    <div class="section-header text-center mb-5">
+                        <h2 class="section-title">
+                            <i class="bi bi-question-circle me-2"></i>Perguntas Frequentes
+                        </h2>
+                        <p class="section-subtitle">Encontre respostas rápidas para as dúvidas mais comuns</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    <i class="bi bi-music-note me-2"></i>Como posso sugerir uma música?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Você pode sugerir músicas através do nosso formulário de contato, WhatsApp ou durante os programas ao vivo. Nossa equipe avalia todas as sugestões!
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    <i class="bi bi-broadcast me-2"></i>Como participar dos programas ao vivo?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Durante os programas ao vivo, você pode ligar para (11) 1234-5678 ou enviar mensagens pelo WhatsApp. Fique atento aos horários na nossa programação!
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    <i class="bi bi-megaphone me-2"></i>Como anunciar na RadioWix?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Entre em contato conosco através do e-mail contato@radiowix.com.br ou telefone (11) 1234-5678. Nossa equipe comercial terá prazer em atendê-lo!
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    <i class="bi bi-headphones me-2"></i>Posso ouvir a rádio online?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Sim! Você pode ouvir nossa programação 24h através do nosso site, aplicativo mobile ou plataformas de streaming como Spotify e TuneIn.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mapa (Placeholder) -->
+        <section class="map-section mt-5 mb-5">
+            <div class="row">
+                <div class="col-12">
+                    <div class="section-header text-center mb-4">
+                        <h2 class="section-title">
+                            <i class="bi bi-geo-alt me-2"></i>Nossa Localização
+                        </h2>
+                        <p class="section-subtitle">Venha nos visitar!</p>
+                    </div>
+                    <div class="map-placeholder">
+                        <div class="map-content">
+                            <i class="bi bi-geo-alt-fill map-icon"></i>
+                            <h4>RadioWix</h4>
+                            <p>Rua das Ondas, 123 - Centro<br>São Paulo, SP - CEP: 01234-567</p>
+                            <button class="btn btn-primary">
+                                <i class="bi bi-map me-1"></i>Ver no Google Maps
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white pt-5 pb-3 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="fw-bold mb-3">
+                        <i class="bi bi-broadcast-pin me-2"></i>RadioWix
+                    </h5>
+                    <p class="text-white-50 mb-3">
+                        Sua estação de rádio digital favorita. Música, podcasts e entretenimento de qualidade para todos os momentos.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-white-50 fs-4" aria-label="Facebook" title="Facebook">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                        <a href="#" class="text-white-50 fs-4" aria-label="Instagram" title="Instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                        <a href="#" class="text-white-50 fs-4" aria-label="Twitter" title="Twitter">
+                            <i class="bi bi-twitter"></i>
+                        </a>
+                        <a href="#" class="text-white-50 fs-4" aria-label="YouTube" title="YouTube">
+                            <i class="bi bi-youtube"></i>
+                        </a>
+                        <a href="#" class="text-white-50 fs-4" aria-label="Spotify" title="Spotify">
+                            <i class="bi bi-spotify"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="fw-bold mb-3">Navegação</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <a href="index.html" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-house me-1"></i>Home
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="programacao.html" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-calendar3 me-1"></i>Programação
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="podcasts.html" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-headphones me-1"></i>Podcasts
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="locutores.html" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-people me-1"></i>Locutores
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h6 class="fw-bold mb-3">Ouça em</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <a href="#" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-spotify me-2"></i>Spotify
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-apple me-2"></i>Apple Podcasts
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-google me-2"></i>Google Podcasts
+                            </a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#" class="text-white-50 text-decoration-none">
+                                <i class="bi bi-rss me-2"></i>Feed RSS
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 mb-4">
+                    <h6 class="fw-bold mb-3">Contato</h6>
+                    <ul class="list-unstyled text-white-50">
+                        <li class="mb-2">
+                            <i class="bi bi-envelope me-2"></i>contato@radiowix.com
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-telephone me-2"></i>(11) 99999-9999
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-geo-alt me-2"></i>São Paulo, SP
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-clock me-2"></i>24h no ar
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <hr class="border-white-50 my-4">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-white-50 mb-0">
+                        &copy; 2025 RadioWix. Todos os direitos reservados.
+                    </p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <small class="text-white-50">
+                        <a href="politica-privacidade.html" class="text-white-50 text-decoration-none me-3">Política de Privacidade</a>
+                        <a href="#" class="text-white-50 text-decoration-none">Termos de Uso</a>
+                    </small>
+                </div>
+            </div>
+            <div class="row mt-2">
+                <div class="col-12 text-center">
+                    <small class="text-white-50" style="opacity: 0.7; font-size: 0.75rem;">
+                        <i class="bi bi-mortarboard me-1"></i>Projeto desenvolvido para fins acadêmicos
+                    </small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Controlador Global de Áudio -->
+    <script src="js/audio-controller.js"></script>
+    
+    <!-- JavaScript do Formulário -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const form = document.querySelector('.contact-form');
+            const submitBtn = document.querySelector('.contact-submit-btn');
+
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Animação do botão
+                submitBtn.innerHTML = '<i class="bi bi-hourglass-split me-2"></i>Enviando...';
+                submitBtn.disabled = true;
+
+                // Simular envio (substituir por lógica real)
+                setTimeout(() => {
+                    submitBtn.innerHTML = '<i class="bi bi-check-circle me-2"></i>Mensagem Enviada!';
+                    submitBtn.classList.remove('btn-primary');
+                    submitBtn.classList.add('btn-success');
+                    
+                    setTimeout(() => {
+                        form.reset();
+                        submitBtn.innerHTML = '<i class="bi bi-send me-2"></i>Enviar Mensagem';
+                        submitBtn.classList.remove('btn-success');
+                        submitBtn.classList.add('btn-primary');
+                        submitBtn.disabled = false;
+                    }, 3000);
+                }, 2000);
+            });
+
+            // Máscara para telefone
+            const telefoneInput = document.getElementById('telefone');
+            telefoneInput.addEventListener('input', function(e) {
+                let value = e.target.value.replace(/\D/g, '');
+                if (value.length <= 11) {
+                    value = value.replace(/(\d{2})(\d{5})(\d{4})/, '($1) $2-$3');
+                    if (value.length <= 14) {
+                        value = value.replace(/(\d{2})(\d{4})(\d{4})/, '($1) $2-$3');
+                    }
+                }
+                e.target.value = value;
+            });
+        });
+    </script>
+</body>
+</html>

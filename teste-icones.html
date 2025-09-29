@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste Bootstrap Icons Local</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="node_modules/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons Local -->
+    <link rel="stylesheet" href="node_modules/bootstrap-icons/font/bootstrap-icons.css">
+</head>
+<body>
+    <div class="container my-5">
+        <h1 class="text-center mb-5">
+            <i class="bi bi-check-circle text-success"></i>
+            Teste Bootstrap Icons Local
+        </h1>
+        
+        <div class="row g-4">
+            <div class="col-md-3 text-center">
+                <i class="bi bi-broadcast text-primary" style="font-size: 3rem;"></i>
+                <h5 class="mt-2">Broadcast</h5>
+            </div>
+            <div class="col-md-3 text-center">
+                <i class="bi bi-headphones text-success" style="font-size: 3rem;"></i>
+                <h5 class="mt-2">Headphones</h5>
+            </div>
+            <div class="col-md-3 text-center">
+                <i class="bi bi-music-note text-warning" style="font-size: 3rem;"></i>
+                <h5 class="mt-2">Music Note</h5>
+            </div>
+            <div class="col-md-3 text-center">
+                <i class="bi bi-heart-fill text-danger" style="font-size: 3rem;"></i>
+                <h5 class="mt-2">Heart</h5>
+            </div>
+        </div>
+        
+        <div class="alert alert-success mt-5">
+            <i class="bi bi-info-circle me-2"></i>
+            <strong>Ícones funcionando!</strong> Se você consegue ver os ícones acima, significa que os Bootstrap Icons estão carregando corretamente de forma local.
+        </div>
+        
+        <div class="card mt-4">
+            <div class="card-header">
+                <i class="bi bi-gear me-2"></i>Configuração Atual
+            </div>
+            <div class="card-body">
+                <ul class="list-unstyled">
+                    <li><i class="bi bi-check text-success me-2"></i>Bootstrap CSS: Local (node_modules)</li>
+                    <li><i class="bi bi-check text-success me-2"></i>Bootstrap Icons: Local (node_modules)</li>
+                    <li><i class="bi bi-check text-success me-2"></i>Arquivos de fonte: .woff e .woff2</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
